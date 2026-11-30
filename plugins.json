@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:12:00Z",
+ "updated": "2026-11-30T16:51:47Z",
  "plugins": [
   {
    "name": "Vital",
@@ -363,26 +363,26 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3557,
+   "stars": 3566,
    "license": "Apache-2.0",
-   "version": "v2.2.0",
+   "version": "v2.2.1",
    "download": {
-    "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.0/NeuralNote_Installer_Mac_arm64.pkg",
+    "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.1/NeuralNote_Installer_Mac_arm64.pkg",
     "name": "NeuralNote_Installer_Mac_arm64.pkg",
-    "size": 65510351,
+    "size": 65536320,
     "type": "pkg"
    },
    "downloads": {
     "mac": {
-     "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.0/NeuralNote_Installer_Mac_arm64.pkg",
+     "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.1/NeuralNote_Installer_Mac_arm64.pkg",
      "name": "NeuralNote_Installer_Mac_arm64.pkg",
-     "size": 65510351,
+     "size": 65536320,
      "type": "pkg"
     },
     "windows": {
-     "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.0/NeuralNote_Installer_Windows_x64.exe",
+     "url": "https://github.com/DamRsn/NeuralNote/releases/download/v2.2.1/NeuralNote_Installer_Windows_x64.exe",
      "name": "NeuralNote_Installer_Windows_x64.exe",
-     "size": 42527792,
+     "size": 42539128,
      "type": "exe"
     }
    },
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1091,
+   "stars": 1095,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -584,7 +584,7 @@
    "about": "A JUCE plugin for broadband noise reduction",
    "url": "https://github.com/lucianodato/noise-repellent",
    "repo": "lucianodato/noise-repellent",
-   "stars": 581,
+   "stars": 580,
    "license": null,
    "version": "v0.4.1",
    "download": {
@@ -655,7 +655,7 @@
    "about": "A soundfont editor for quickly designing musical instruments.",
    "url": "https://www.polyphone.io",
    "repo": "davy7125/polyphone",
-   "stars": 491,
+   "stars": 490,
    "license": "GPL-3.0",
    "version": "2.7.3",
    "download": {
@@ -734,32 +734,32 @@
    "about": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 348,
+   "stars": 349,
    "license": "GPL-3.0",
-   "version": "v0.20.1",
+   "version": "v0.20.2",
    "download": {
-    "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.1/INTERSECT-v0.20.1-macOS-arm64.zip",
-    "name": "INTERSECT-v0.20.1-macOS-arm64.zip",
-    "size": 10787866,
+    "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-macOS-arm64.zip",
+    "name": "INTERSECT-v0.20.2-macOS-arm64.zip",
+    "size": 10848668,
     "type": "zip"
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.1/INTERSECT-v0.20.1-Linux-x64.zip",
-     "name": "INTERSECT-v0.20.1-Linux-x64.zip",
-     "size": 9575963,
+     "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-Linux-x64.zip",
+     "name": "INTERSECT-v0.20.2-Linux-x64.zip",
+     "size": 9611578,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.1/INTERSECT-v0.20.1-macOS-arm64.zip",
-     "name": "INTERSECT-v0.20.1-macOS-arm64.zip",
-     "size": 10787866,
+     "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-macOS-arm64.zip",
+     "name": "INTERSECT-v0.20.2-macOS-arm64.zip",
+     "size": 10848668,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.1/INTERSECT-v0.20.1-Windows-x64.zip",
-     "name": "INTERSECT-v0.20.1-Windows-x64.zip",
-     "size": 8006635,
+     "url": "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-Windows-x64.zip",
+     "name": "INTERSECT-v0.20.2-Windows-x64.zip",
+     "size": 8032219,
      "type": "zip"
     }
    },
@@ -776,7 +776,7 @@
    "about": "Collection of LADSPA/LV2/VST/JACK audio plugins for high-quality processing",
    "url": "http://www.zamaudio.com/?p=976",
    "repo": "zamaudio/zam-plugins",
-   "stars": 327,
+   "stars": 326,
    "license": "GPL-2.0",
    "version": "4.5",
    "download": {
@@ -888,43 +888,13 @@
    "source": "github"
   },
   {
-   "name": "Ami Sampler VST",
-   "vendor": "astriiddev",
-   "kind": "instrument",
-   "about": "VSTi  8-bit Sampler inspired by the sound of the famous Commodore Amiga for Windows/MacOS/Linux using VST3/AU/LV2",
-   "url": "https://github.com/astriiddev/Ami-Sampler-VST",
-   "repo": "astriiddev/Ami-Sampler-VST",
-   "stars": 237,
-   "license": "GPL-3.0",
-   "version": "v0.7.2",
-   "download": {
-    "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg",
-    "name": "AmiSampler_macOS.pkg",
-    "size": 10980161,
-    "type": "pkg"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg",
-     "name": "AmiSampler_macOS.pkg",
-     "size": 10980161,
-     "type": "pkg"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "ZLCompressor",
    "vendor": "ZL-Audio",
    "kind": "effect",
    "about": "dynamic range processor plugin",
    "url": "https://zl-audio.github.io/plugins/zlcompressor/",
    "repo": "ZL-Audio/ZLCompressor",
-   "stars": 237,
+   "stars": 238,
    "license": "AGPL-3.0",
    "version": "0.6.1",
    "download": {
@@ -951,6 +921,36 @@
      "name": "ZL.Compressor-0.6.1-Windows-x86-64.msi",
      "size": 10944512,
      "type": "msi"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Ami Sampler VST",
+   "vendor": "astriiddev",
+   "kind": "instrument",
+   "about": "VSTi  8-bit Sampler inspired by the sound of the famous Commodore Amiga for Windows/MacOS/Linux using VST3/AU/LV2",
+   "url": "https://github.com/astriiddev/Ami-Sampler-VST",
+   "repo": "astriiddev/Ami-Sampler-VST",
+   "stars": 237,
+   "license": "GPL-3.0",
+   "version": "v0.7.2",
+   "download": {
+    "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg",
+    "name": "AmiSampler_macOS.pkg",
+    "size": 10980161,
+    "type": "pkg"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg",
+     "name": "AmiSampler_macOS.pkg",
+     "size": 10980161,
+     "type": "pkg"
     }
    },
    "formats": [
@@ -1008,7 +1008,7 @@
    "about": "NeuralRack is a Neural Model and Impulse Response File loader for Linux/Windows.",
    "url": "https://github.com/brummer10/NeuralRack",
    "repo": "brummer10/NeuralRack",
-   "stars": 223,
+   "stars": 224,
    "license": "BSD-3-Clause",
    "version": "v0.4.1",
    "download": null,
@@ -1033,7 +1033,7 @@
    "about": "Wavetable synth",
    "url": "https://socalabs.com/synths/wavetable/",
    "repo": "FigBug/Wavetable",
-   "stars": 220,
+   "stars": 221,
    "license": "BSD-3-Clause",
    "version": "v1.0.37",
    "download": {
@@ -1069,7 +1069,7 @@
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 206,
+   "stars": 205,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1564,15 +1564,15 @@
    "about": "LV2/VSTi drum machine that can use Hydrogen, SFZ, and own drumkit formats",
    "url": "https://psemiletov.github.io/drumlabooh/",
    "repo": "psemiletov/drumlabooh",
-   "stars": 144,
+   "stars": 146,
    "license": "GPL-3.0",
-   "version": "14.1.0",
+   "version": "14.2.0",
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/psemiletov/drumlabooh/releases/download/14.1.0/drumlabooh-installer.exe",
+     "url": "https://github.com/psemiletov/drumlabooh/releases/download/14.2.0/drumlabooh-installer.exe",
      "name": "drumlabooh-installer.exe",
-     "size": 188654461,
+     "size": 188653325,
      "type": "exe"
     }
    },
@@ -1698,6 +1698,42 @@
    "source": "github"
   },
   {
+   "name": "Plasma",
+   "vendor": "Dimethoxy",
+   "kind": "effect",
+   "about": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
+   "url": "https://dimethoxy.com",
+   "repo": "Dimethoxy/Plasma",
+   "stars": 119,
+   "license": "AGPL-3.0",
+   "version": "v1.2.1",
+   "download": {
+    "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-macos.pkg",
+    "name": "plasma-v1.2.1-macos.pkg",
+    "size": 11398049,
+    "type": "pkg"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-macos.pkg",
+     "name": "plasma-v1.2.1-macos.pkg",
+     "size": 11398049,
+     "type": "pkg"
+    },
+    "windows": {
+     "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-windows.exe",
+     "name": "plasma-v1.2.1-windows.exe",
+     "size": 3991791,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "OS 251",
    "vendor": "utokusa",
    "kind": "instrument",
@@ -1731,42 +1767,6 @@
      "name": "OS-251-Windows.zip",
      "size": 2397407,
      "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Plasma",
-   "vendor": "Dimethoxy",
-   "kind": "effect",
-   "about": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
-   "url": "https://dimethoxy.com",
-   "repo": "Dimethoxy/Plasma",
-   "stars": 118,
-   "license": "AGPL-3.0",
-   "version": "v1.2.1",
-   "download": {
-    "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-macos.pkg",
-    "name": "plasma-v1.2.1-macos.pkg",
-    "size": 11398049,
-    "type": "pkg"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-macos.pkg",
-     "name": "plasma-v1.2.1-macos.pkg",
-     "size": 11398049,
-     "type": "pkg"
-    },
-    "windows": {
-     "url": "https://github.com/Dimethoxy/Plasma/releases/download/v1.2.1/plasma-v1.2.1-windows.exe",
-     "name": "plasma-v1.2.1-windows.exe",
-     "size": 3991791,
-     "type": "exe"
     }
    },
    "formats": [
@@ -2029,39 +2029,39 @@
    "source": "github"
   },
   {
-   "name": "ZLSpectrumEqualizer",
-   "vendor": "ZL-Audio",
+   "name": "PerceptoMap",
+   "vendor": "hqrrr",
    "kind": "effect",
-   "about": "dynamic spectrum equalizer plugin",
-   "url": "https://zl-audio.github.io/plugins/zlspeceq/",
-   "repo": "ZL-Audio/ZLSpectrumEqualizer",
-   "stars": 92,
+   "about": "From frequencies to feeling",
+   "url": "https://github.com/hqrrr/PerceptoMap",
+   "repo": "hqrrr/PerceptoMap",
+   "stars": 84,
    "license": "AGPL-3.0",
-   "version": "0.1.2",
+   "version": "v0.18.2",
    "download": {
-    "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-    "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-    "size": 5808458,
-    "type": "dmg"
+    "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
+    "name": "PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
+    "size": 1501920,
+    "type": "zip"
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
-     "size": 6294913,
+     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_linux_x64.zip",
+     "name": "PerceptoMap_vst3_v0.18.2_linux_x64.zip",
+     "size": 2104447,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-     "size": 5808458,
-     "type": "dmg"
+     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
+     "name": "PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
+     "size": 1501920,
+     "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
-     "size": 6299648,
-     "type": "msi"
+     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_windows_x64.zip",
+     "name": "PerceptoMap_vst3_v0.18.2_windows_x64.zip",
+     "size": 2717837,
+     "type": "zip"
     }
    },
    "formats": [
@@ -2103,48 +2103,6 @@
      "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.18.0/Overtonium-v1.18.0-Windows.zip",
      "name": "Overtonium-v1.18.0-Windows.zip",
      "size": 8329650,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "PerceptoMap",
-   "vendor": "hqrrr",
-   "kind": "effect",
-   "about": "From frequencies to feeling",
-   "url": "https://github.com/hqrrr/PerceptoMap",
-   "repo": "hqrrr/PerceptoMap",
-   "stars": 84,
-   "license": "AGPL-3.0",
-   "version": "v0.18.2",
-   "download": {
-    "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
-    "name": "PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
-    "size": 1501920,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_linux_x64.zip",
-     "name": "PerceptoMap_vst3_v0.18.2_linux_x64.zip",
-     "size": 2104447,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
-     "name": "PerceptoMap_vst3_v0.18.2_macOS_arm.zip",
-     "size": 1501920,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_windows_x64.zip",
-     "name": "PerceptoMap_vst3_v0.18.2_windows_x64.zip",
-     "size": 2717837,
      "type": "zip"
     }
    },
@@ -2299,7 +2257,7 @@
    "about": "Modular sound glitcher / mangler",
    "url": "fx-mechanics.com",
    "repo": "odoare/Mango",
-   "stars": 71,
+   "stars": 72,
    "license": "AGPL-3.0",
    "version": "v0.2.1",
    "download": {
@@ -2383,7 +2341,7 @@
    "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
    "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
    "repo": "innermost47/grm-guitar-vst",
-   "stars": 67,
+   "stars": 68,
    "license": "AGPL-3.0",
    "version": "v0.4.1",
    "download": null,
