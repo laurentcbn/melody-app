@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:51:47Z",
+ "updated": "2026-12-01T23:47:49Z",
  "plugins": [
   {
    "name": "Vital",
@@ -41,9 +41,9 @@
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-portable-install.zip",
-     "name": "surge-xt-win64-1.3.4-portable-install.zip",
-     "size": 301759660,
+     "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
+     "name": "surge-xt-win64-1.3.4-pluginsonly.zip",
+     "size": 49093875,
      "type": "zip"
     }
    }
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7002,
+   "stars": 7003,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3566,
+   "stars": 3574,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -482,7 +482,7 @@
    "about": "automatic mastering plugin for live streaming, podcasts and internet radio.",
    "url": "https://github.com/trummerschlunk/master_me",
    "repo": "trummerschlunk/master_me",
-   "stars": 766,
+   "stars": 768,
    "license": "GPL-3.0",
    "version": "1.3.1",
    "download": {
@@ -518,32 +518,32 @@
    "about": "A physically modeled synth",
    "url": "https://github.com/tiagolr/ripplerx",
    "repo": "tiagolr/ripplerx",
-   "stars": 667,
+   "stars": 669,
    "license": "GPL-3.0",
-   "version": "v1.5.19",
+   "version": "v1.5.20",
    "download": {
-    "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.19/ripplerx-macos-v1.5.19.zip",
-    "name": "ripplerx-macos-v1.5.19.zip",
-    "size": 15634131,
+    "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-macos-v1.5.20.zip",
+    "name": "ripplerx-macos-v1.5.20.zip",
+    "size": 15866589,
     "type": "zip"
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.19/ripplerx-linux-v1.5.19.zip",
-     "name": "ripplerx-linux-v1.5.19.zip",
-     "size": 6379092,
+     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-linux-v1.5.20.zip",
+     "name": "ripplerx-linux-v1.5.20.zip",
+     "size": 6361099,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.19/ripplerx-macos-v1.5.19.zip",
-     "name": "ripplerx-macos-v1.5.19.zip",
-     "size": 15634131,
+     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-macos-v1.5.20.zip",
+     "name": "ripplerx-macos-v1.5.20.zip",
+     "size": 15866589,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.19/ripplerx-win-v1.5.19.zip",
-     "name": "ripplerx-win-v1.5.19.zip",
-     "size": 6929945,
+     "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-win-v1.5.20.zip",
+     "name": "ripplerx-win-v1.5.20.zip",
+     "size": 6953124,
      "type": "zip"
     }
    },
@@ -811,7 +811,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 318,
+   "stars": 319,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -1480,7 +1480,7 @@
    "about": "algorithmic reverb plugin based on CloudSeed",
    "url": "https://github.com/xunil-cloud/CloudReverb",
    "repo": "xunil-cloud/CloudReverb",
-   "stars": 147,
+   "stars": 148,
    "license": "GPL-3.0",
    "version": "v0.5",
    "download": {
@@ -1632,7 +1632,7 @@
    "about": "A VST reverb effect in which the reflections can be frozen, filtered, pitch shifted and ultimately disintegrated.",
    "url": "https://www.igorski.nl/download/fogpad",
    "repo": "igorski/fogpad",
-   "stars": 131,
+   "stars": 133,
    "license": "MIT",
    "version": "1.0.3",
    "download": {
@@ -1668,7 +1668,7 @@
    "about": "VST delay plugin where the repeats degrade in resolution",
    "url": "https://www.igorski.nl/download/regrader",
    "repo": "igorski/regrader",
-   "stars": 124,
+   "stars": 125,
    "license": "MIT",
    "version": "1.0.5",
    "download": {
@@ -1823,26 +1823,26 @@
    "about": "open wav media browser",
    "url": "https://samplaman.github.io/owmb/",
    "repo": "samplaman/owmb",
-   "stars": 116,
+   "stars": 117,
    "license": null,
    "version": "1.0.0",
    "download": {
     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
     "name": "OWMB-macOS-Universal-Installer.dmg",
-    "size": 50158656,
+    "size": 51520969,
     "type": "dmg"
    },
    "downloads": {
     "windows": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
      "name": "OWMB-Windows-11-x64.zip",
-     "size": 9609938,
+     "size": 10016159,
      "type": "zip"
     },
     "mac": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
      "name": "OWMB-macOS-Universal-Installer.dmg",
-     "size": 50158656,
+     "size": 51520969,
      "type": "dmg"
     }
    },
@@ -1858,7 +1858,7 @@
    "about": "12-band equalizer designed for precise spectral shaping, mixing, mastering, and corrective audio processing.",
    "url": "https://github.com/brummer10/ToneShiftEQ",
    "repo": "brummer10/ToneShiftEQ",
-   "stars": 113,
+   "stars": 112,
    "license": "BSD-3-Clause",
    "version": "v1.3.0",
    "download": null,
@@ -2293,13 +2293,44 @@
    "source": "github"
   },
   {
+   "name": "Grm Guitar Vst",
+   "vendor": "innermost47",
+   "kind": "instrument",
+   "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
+   "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
+   "repo": "innermost47/grm-guitar-vst",
+   "stars": 71,
+   "license": "AGPL-3.0",
+   "version": "v0.4.1",
+   "download": null,
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.4.1/GRM-Guitar-linux-vst3.zip",
+     "name": "GRM-Guitar-linux-vst3.zip",
+     "size": 4627991,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.4.1/GRM.Guitar-windows.vst3.zip",
+     "name": "GRM.Guitar-windows.vst3.zip",
+     "size": 4302283,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Vocal Gate",
    "vendor": "dan-k-k",
    "kind": "effect",
    "about": "Free real-time AI Noise Gate VST3/AU plugin. Removes coughs, sneezes, and other artifacts from your live streams, podcasts, and videos.",
    "url": "https://github.com/dan-k-k/vocal-gate",
    "repo": "dan-k-k/vocal-gate",
-   "stars": 69,
+   "stars": 70,
    "license": "GPL-3.0",
    "version": "v1.0.5",
    "download": {
@@ -2326,37 +2357,6 @@
      "name": "VocalGate_Windows_Installer.exe",
      "size": 31330154,
      "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Grm Guitar Vst",
-   "vendor": "innermost47",
-   "kind": "instrument",
-   "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
-   "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
-   "repo": "innermost47/grm-guitar-vst",
-   "stars": 68,
-   "license": "AGPL-3.0",
-   "version": "v0.4.1",
-   "download": null,
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.4.1/GRM-Guitar-linux-vst3.zip",
-     "name": "GRM-Guitar-linux-vst3.zip",
-     "size": 4627991,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.4.1/GRM.Guitar-windows.vst3.zip",
-     "name": "GRM.Guitar-windows.vst3.zip",
-     "size": 4302283,
-     "type": "zip"
     }
    },
    "formats": [
@@ -2511,31 +2511,6 @@
    "source": "github"
   },
   {
-   "name": "Niner",
-   "vendor": "hyperfocusdsp",
-   "kind": "instrument",
-   "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
-   "url": "https://github.com/hyperfocusdsp/niner",
-   "repo": "hyperfocusdsp/niner",
-   "stars": 47,
-   "license": "GPL-3.0",
-   "version": "v1.0.1",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/hyperfocusdsp/niner/releases/download/v1.0.1/niner-windows-x86_64.zip",
-     "name": "niner-windows-x86_64.zip",
-     "size": 22861704,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Firefly Synth 2",
    "vendor": "sjoerdvankreel",
    "kind": "instrument",
@@ -2573,6 +2548,31 @@
    },
    "formats": [
     "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Niner",
+   "vendor": "hyperfocusdsp",
+   "kind": "instrument",
+   "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
+   "url": "https://github.com/hyperfocusdsp/niner",
+   "repo": "hyperfocusdsp/niner",
+   "stars": 47,
+   "license": "GPL-3.0",
+   "version": "v1.0.1",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/hyperfocusdsp/niner/releases/download/v1.0.1/niner-windows-x86_64.zip",
+     "name": "niner-windows-x86_64.zip",
+     "size": 22861704,
+     "type": "zip"
+    }
+   },
+   "formats": [
     "CLAP",
     "AU"
    ],
@@ -2718,13 +2718,13 @@
    "repo": "philipz794/MicVST",
    "stars": 42,
    "license": "GPL-3.0",
-   "version": "v1.2.0",
+   "version": "v1.2.1",
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/philipz794/MicVST/releases/download/v1.2.0/MicVST.exe",
+     "url": "https://github.com/philipz794/MicVST/releases/download/v1.2.1/MicVST.exe",
      "name": "MicVST.exe",
-     "size": 9134592,
+     "size": 9220608,
      "type": "exe"
     }
    },
@@ -2741,7 +2741,7 @@
    "about": "EMT 246 inspired digital reverb plugin",
    "url": "https://github.com/tehguitarist/REV-246",
    "repo": "tehguitarist/REV-246",
-   "stars": 41,
+   "stars": 42,
    "license": "AGPL-3.0",
    "version": "plugin-v1.0.3",
    "download": {
@@ -2767,6 +2767,36 @@
      "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Windows-v1.0.3.zip",
      "name": "REV246-Windows-v1.0.3.zip",
      "size": 6721682,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "DeepFilterNet3 VST3",
+   "vendor": "Shuichi346",
+   "kind": "effect",
+   "about": "This is a VST3 plugin that uses the DeepFilterNet3 neural network for high-quality noise suppression.",
+   "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
+   "repo": "Shuichi346/DeepFilterNet3-VST3",
+   "stars": 41,
+   "license": "MIT",
+   "version": "v0.7.0",
+   "download": {
+    "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
+    "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
+    "size": 88209537,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
+     "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
+     "size": 88209537,
      "type": "zip"
     }
    },
@@ -2809,36 +2839,6 @@
      "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip",
      "name": "NoAmpLowRiderDI-Windows-v1.0.4.zip",
      "size": 20742448,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "DeepFilterNet3 VST3",
-   "vendor": "Shuichi346",
-   "kind": "effect",
-   "about": "This is a VST3 plugin that uses the DeepFilterNet3 neural network for high-quality noise suppression.",
-   "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
-   "repo": "Shuichi346/DeepFilterNet3-VST3",
-   "stars": 40,
-   "license": "MIT",
-   "version": "v0.7.0",
-   "download": {
-    "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-    "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
-    "size": 88209537,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-     "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
-     "size": 88209537,
      "type": "zip"
     }
    },
