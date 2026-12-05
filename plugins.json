@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:54:28Z",
+ "updated": "2026-12-05T14:17:11Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7008,
+   "stars": 7009,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3594,
+   "stars": 3607,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -518,7 +518,7 @@
    "about": "A physically modeled synth",
    "url": "https://github.com/tiagolr/ripplerx",
    "repo": "tiagolr/ripplerx",
-   "stars": 671,
+   "stars": 672,
    "license": "GPL-3.0",
    "version": "v1.5.20",
    "download": {
@@ -584,7 +584,7 @@
    "about": "A JUCE plugin for broadband noise reduction",
    "url": "https://github.com/lucianodato/noise-repellent",
    "repo": "lucianodato/noise-repellent",
-   "stars": 580,
+   "stars": 581,
    "license": null,
    "version": "v0.4.1",
    "download": {
@@ -620,7 +620,7 @@
    "about": "Simple software synthesizer for Linux",
    "url": "https://github.com/amsynth/amsynth",
    "repo": "amsynth/amsynth",
-   "stars": 508,
+   "stars": 509,
    "license": "GPL-2.0",
    "version": "release-2.0.1",
    "download": {
@@ -655,7 +655,7 @@
    "about": "A soundfont editor for quickly designing musical instruments.",
    "url": "https://www.polyphone.io",
    "repo": "davy7125/polyphone",
-   "stars": 490,
+   "stars": 491,
    "license": "GPL-3.0",
    "version": "2.7.3",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 352,
+   "stars": 355,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -811,7 +811,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 322,
+   "stars": 324,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -853,7 +853,7 @@
    "about": "Convolution reverb with pre and post modulation",
    "url": "https://github.com/tiagolr/reevr",
    "repo": "tiagolr/reevr",
-   "stars": 305,
+   "stars": 306,
    "license": "GPL-3.0",
    "version": "v1.4.0",
    "download": {
@@ -894,7 +894,7 @@
    "about": "dynamic range processor plugin",
    "url": "https://zl-audio.github.io/plugins/zlcompressor/",
    "repo": "ZL-Audio/ZLCompressor",
-   "stars": 239,
+   "stars": 240,
    "license": "AGPL-3.0",
    "version": "0.6.1",
    "download": {
@@ -966,7 +966,7 @@
    "about": "Just a Sample is a modern, open-source audio sampler",
    "url": "https://bobona.github.io/just-a-sample/",
    "repo": "BOBONA/Just-a-Sample",
-   "stars": 229,
+   "stars": 230,
    "license": "MIT",
    "version": "v1.3-latest",
    "download": {
@@ -1069,7 +1069,7 @@
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 207,
+   "stars": 209,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1146,9 +1146,9 @@
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-app-v0.9.12-win64.zip",
-     "name": "Ratatouille.lv2-app-v0.9.12-win64.zip",
-     "size": 3084391,
+     "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-vst2-v0.9.12-win64.zip",
+     "name": "Ratatouille.lv2-vst2-v0.9.12-win64.zip",
+     "size": 2955966,
      "type": "zip"
     }
    },
@@ -1188,7 +1188,7 @@
    "about": "Envelope based filter modulator",
    "url": "https://github.com/tiagolr/filtr",
    "repo": "tiagolr/filtr",
-   "stars": 182,
+   "stars": 183,
    "license": "AGPL-3.0",
    "version": "v1.3.0",
    "download": {
@@ -1337,7 +1337,7 @@
    "about": "A Dual Delay with more features than it should",
    "url": "https://github.com/tiagolr/qdelay",
    "repo": "tiagolr/qdelay",
-   "stars": 169,
+   "stars": 170,
    "license": "GPL-3.0",
    "version": "v1.2.3",
    "download": {
@@ -1378,7 +1378,7 @@
    "about": "splitter plugin",
    "url": "https://zl-audio.github.io/plugins/zlsplitter/",
    "repo": "ZL-Audio/ZLSplitter",
-   "stars": 169,
+   "stars": 170,
    "license": "AGPL-3.0",
    "version": "0.4.0",
    "download": {
@@ -1480,7 +1480,7 @@
    "about": "algorithmic reverb plugin based on CloudSeed",
    "url": "https://github.com/xunil-cloud/CloudReverb",
    "repo": "xunil-cloud/CloudReverb",
-   "stars": 149,
+   "stars": 150,
    "license": "GPL-3.0",
    "version": "v0.5",
    "download": {
@@ -1522,7 +1522,7 @@
    "about": "A MIDI driven, performance oriented, versatile synthesizer.",
    "url": "https://attilammagyar.github.io/js80p/",
    "repo": "attilammagyar/js80p",
-   "stars": 147,
+   "stars": 148,
    "license": "GPL-3.0",
    "version": "v4.1.1",
    "download": {
@@ -1698,6 +1698,82 @@
    "source": "github"
   },
   {
+   "name": "BananaV",
+   "vendor": "acasoq-web",
+   "kind": "effect",
+   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
+   "url": "https://bananav-editor.github.io/",
+   "repo": "acasoq-web/BananaV",
+   "stars": 124,
+   "license": "GPL-3.0",
+   "version": "v0.4.0",
+   "download": {
+    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+    "name": "BananaV-0.4.0-macos-universal.dmg",
+    "size": 66958550,
+    "type": "dmg"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
+     "name": "BananaV-0.4.0-linux-x64-docs.zip",
+     "size": 135210,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+     "name": "BananaV-0.4.0-macos-universal.dmg",
+     "size": 66958550,
+     "type": "dmg"
+    },
+    "windows": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
+     "name": "BananaV-0.4.0-windows-x64.zip",
+     "size": 21176121,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Owmb",
+   "vendor": "samplaman",
+   "kind": "effect",
+   "about": "open wav media browser",
+   "url": "https://samplaman.github.io/owmb/",
+   "repo": "samplaman/owmb",
+   "stars": 121,
+   "license": null,
+   "version": "1.0.0",
+   "download": {
+    "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
+    "name": "OWMB-macOS-Universal-Installer.dmg",
+    "size": 52079641,
+    "type": "dmg"
+   },
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
+     "name": "OWMB-Windows-11-x64.zip",
+     "size": 10227114,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
+     "name": "OWMB-macOS-Universal-Installer.dmg",
+     "size": 52079641,
+     "type": "dmg"
+    }
+   },
+   "formats": [
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Plasma",
    "vendor": "Dimethoxy",
    "kind": "effect",
@@ -1729,41 +1805,6 @@
    },
    "formats": [
     "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Owmb",
-   "vendor": "samplaman",
-   "kind": "effect",
-   "about": "open wav media browser",
-   "url": "https://samplaman.github.io/owmb/",
-   "repo": "samplaman/owmb",
-   "stars": 119,
-   "license": null,
-   "version": "1.0.0",
-   "download": {
-    "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
-    "name": "OWMB-macOS-Universal-Installer.dmg",
-    "size": 51760608,
-    "type": "dmg"
-   },
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
-     "name": "OWMB-Windows-11-x64.zip",
-     "size": 10113890,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
-     "name": "OWMB-macOS-Universal-Installer.dmg",
-     "size": 51760608,
-     "type": "dmg"
-    }
-   },
-   "formats": [
     "AU"
    ],
    "source": "github"
@@ -1817,7 +1858,7 @@
    "about": "Audio/signal visualizer plugin",
    "url": "https://jthorborg.com/index.html?ipage=signalizer",
    "repo": "jthorborg/signalizer",
-   "stars": 117,
+   "stars": 118,
    "license": null,
    "version": "v0.5.0",
    "download": {
@@ -1919,7 +1960,7 @@
    "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
    "url": "https://astramusic.dev/prism",
    "repo": "Boof2015/prism",
-   "stars": 101,
+   "stars": 103,
    "license": "GPL-3.0",
    "version": "v0.4.0-beta",
    "download": {
@@ -1992,6 +2033,48 @@
    "source": "github"
   },
   {
+   "name": "ZLSpectrumEqualizer",
+   "vendor": "ZL-Audio",
+   "kind": "effect",
+   "about": "dynamic spectrum equalizer plugin",
+   "url": "https://zl-audio.github.io/plugins/zlspeceq/",
+   "repo": "ZL-Audio/ZLSpectrumEqualizer",
+   "stars": 94,
+   "license": "AGPL-3.0",
+   "version": "0.1.2",
+   "download": {
+    "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
+    "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
+    "size": 5808458,
+    "type": "dmg"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
+     "name": "ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
+     "size": 6294913,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
+     "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
+     "size": 5808458,
+     "type": "dmg"
+    },
+    "windows": {
+     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
+     "name": "ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
+     "size": 6299648,
+     "type": "msi"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Disflux",
    "vendor": "Dimethoxy",
    "kind": "instrument",
@@ -2024,48 +2107,6 @@
    "formats": [
     "VST3",
     "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "ZLSpectrumEqualizer",
-   "vendor": "ZL-Audio",
-   "kind": "effect",
-   "about": "dynamic spectrum equalizer plugin",
-   "url": "https://zl-audio.github.io/plugins/zlspeceq/",
-   "repo": "ZL-Audio/ZLSpectrumEqualizer",
-   "stars": 92,
-   "license": "AGPL-3.0",
-   "version": "0.1.2",
-   "download": {
-    "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-    "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-    "size": 5808458,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
-     "size": 6294913,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-     "size": 5808458,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
-     "size": 6299648,
-     "type": "msi"
-    }
-   },
-   "formats": [
-    "VST3",
     "AU"
    ],
    "source": "github"
@@ -2108,6 +2149,43 @@
    },
    "formats": [
     "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Freedj 3000",
+   "vendor": "audiodestrukt",
+   "kind": "effect",
+   "about": "Open-hardware DJ deck",
+   "url": "https://audiodestrukt.github.io/freedj-3000/",
+   "repo": "audiodestrukt/freedj-3000",
+   "stars": 85,
+   "license": "GPL-2.0",
+   "version": "v0.3.41",
+   "download": {
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
+    "name": "OpenDeck-0.3.41-macos-universal.zip",
+    "size": 25137602,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
+     "name": "OpenDeck-0.3.41-macos-universal.zip",
+     "size": 25137602,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-windows-x64.zip",
+     "name": "OpenDeck-0.3.41-windows-x64.zip",
+     "size": 18321044,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -2257,80 +2335,44 @@
    "source": "github"
   },
   {
-   "name": "Freedj 3000",
-   "vendor": "audiodestrukt",
-   "kind": "effect",
-   "about": "Open-hardware DJ deck",
-   "url": "https://audiodestrukt.github.io/freedj-3000/",
-   "repo": "audiodestrukt/freedj-3000",
-   "stars": 77,
-   "license": "GPL-2.0",
-   "version": "v0.3.40",
-   "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.40/OpenDeck-0.3.40-macos-universal.zip",
-    "name": "OpenDeck-0.3.40-macos-universal.zip",
-    "size": 24906175,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.40/OpenDeck-0.3.40-macos-universal.zip",
-     "name": "OpenDeck-0.3.40-macos-universal.zip",
-     "size": 24906175,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.40/OpenDeck-0.3.40-windows-x64.zip",
-     "name": "OpenDeck-0.3.40-windows-x64.zip",
-     "size": 18234805,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Grm Guitar Vst",
    "vendor": "innermost47",
    "kind": "instrument",
    "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
    "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
    "repo": "innermost47/grm-guitar-vst",
-   "stars": 73,
+   "stars": 74,
    "license": "AGPL-3.0",
-   "version": "v0.6.0",
+   "version": "v0.6.1",
    "download": {
-    "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.0/GRM-Guitar-macos-vst3.zip",
-    "name": "GRM-Guitar-macos-vst3.zip",
-    "size": 7517868,
+    "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-macos-standalone.zip",
+    "name": "GRM-Guitar-macos-standalone.zip",
+    "size": 7831921,
     "type": "zip"
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.0/GRM-Guitar-linux-vst3.zip",
-     "name": "GRM-Guitar-linux-vst3.zip",
-     "size": 4747170,
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-linux-clap.zip",
+     "name": "GRM-Guitar-linux-clap.zip",
+     "size": 4681994,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.0/GRM-Guitar-macos-vst3.zip",
-     "name": "GRM-Guitar-macos-vst3.zip",
-     "size": 7517868,
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-macos-standalone.zip",
+     "name": "GRM-Guitar-macos-standalone.zip",
+     "size": 7831921,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.0/GRM-Guitar-windows-vst3.zip",
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-windows-vst3.zip",
      "name": "GRM-Guitar-windows-vst3.zip",
-     "size": 4360369,
+     "size": 4360315,
      "type": "zip"
     }
    },
    "formats": [
     "VST3",
+    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -2601,49 +2643,6 @@
    "source": "github"
   },
   {
-   "name": "Firefly Synth 2",
-   "vendor": "sjoerdvankreel",
-   "kind": "instrument",
-   "about": "Semi-modular synthesizer and FX plugin for Windows, Linux and Mac, VST3 and CLAP.",
-   "url": "https://firefly-synth.com/",
-   "repo": "sjoerdvankreel/firefly-synth-2",
-   "stars": 47,
-   "license": "MIT",
-   "version": "v2.1.7",
-   "download": {
-    "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.7/FireflySynth2-mac-vst3-Release.zip",
-    "name": "FireflySynth2-mac-vst3-Release.zip",
-    "size": 15727660,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.7/FireflySynth2-linux-vst3-Release.zip",
-     "name": "FireflySynth2-linux-vst3-Release.zip",
-     "size": 12086846,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.7/FireflySynth2-mac-vst3-Release.zip",
-     "name": "FireflySynth2-mac-vst3-Release.zip",
-     "size": 15727660,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.7/FireflySynth2-windows-vst3-Release.zip",
-     "name": "FireflySynth2-windows-vst3-Release.zip",
-     "size": 11493978,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Niner",
    "vendor": "hyperfocusdsp",
    "kind": "instrument",
@@ -2663,6 +2662,49 @@
     }
    },
    "formats": [
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Firefly Synth 2",
+   "vendor": "sjoerdvankreel",
+   "kind": "instrument",
+   "about": "Semi-modular synthesizer and FX plugin for Windows, Linux and Mac, VST3 and CLAP.",
+   "url": "https://firefly-synth.com/",
+   "repo": "sjoerdvankreel/firefly-synth-2",
+   "stars": 47,
+   "license": "MIT",
+   "version": "v2.1.8",
+   "download": {
+    "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-mac-vst3-Release.zip",
+    "name": "FireflySynth2-mac-vst3-Release.zip",
+    "size": 16980663,
+    "type": "zip"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-linux-clap-Release.zip",
+     "name": "FireflySynth2-linux-clap-Release.zip",
+     "size": 13303820,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-mac-vst3-Release.zip",
+     "name": "FireflySynth2-mac-vst3-Release.zip",
+     "size": 16980663,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-windows-vst3-Release.zip",
+     "name": "FireflySynth2-windows-vst3-Release.zip",
+     "size": 12743163,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
     "CLAP",
     "AU"
    ],
@@ -2772,24 +2814,24 @@
    "repo": "vividfeverdreams/vfd-plugin-suite",
    "stars": 44,
    "license": "AGPL-3.0",
-   "version": "v1.6.5",
+   "version": "v1.6.6",
    "download": {
-    "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.5/Vivid-Fever-Dreams-Suite-v1.6.5-Beta-Intel-Mac.zip",
-    "name": "Vivid-Fever-Dreams-Suite-v1.6.5-Beta-Intel-Mac.zip",
-    "size": 105612276,
+    "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.6/Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
+    "name": "Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
+    "size": 106475379,
     "type": "zip"
    },
    "downloads": {
     "mac": {
-     "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.5/Vivid-Fever-Dreams-Suite-v1.6.5-Beta-Intel-Mac.zip",
-     "name": "Vivid-Fever-Dreams-Suite-v1.6.5-Beta-Intel-Mac.zip",
-     "size": 105612276,
+     "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.6/Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
+     "name": "Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
+     "size": 106475379,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.5/Vivid-Fever-Dreams-Suite-v1.6.5-Beta-Windows-VST3.zip",
-     "name": "Vivid-Fever-Dreams-Suite-v1.6.5-Beta-Windows-VST3.zip",
-     "size": 37514655,
+     "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.6/Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Windows-VST3.zip",
+     "name": "Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Windows-VST3.zip",
+     "size": 37815045,
      "type": "zip"
     }
    },
@@ -2867,43 +2909,13 @@
    "source": "github"
   },
   {
-   "name": "DeepFilterNet3 VST3",
-   "vendor": "Shuichi346",
-   "kind": "effect",
-   "about": "This is a VST3 plugin that uses the DeepFilterNet3 neural network for high-quality noise suppression.",
-   "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
-   "repo": "Shuichi346/DeepFilterNet3-VST3",
-   "stars": 41,
-   "license": "MIT",
-   "version": "v0.7.0",
-   "download": {
-    "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-    "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
-    "size": 88209537,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-     "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
-     "size": 88209537,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "NoAmp Low Rider DI",
    "vendor": "tehguitarist",
    "kind": "effect",
    "about": "Audio plugin based on the SansAmp Bass Driver DI using circuit analysis instead of captures.",
    "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI",
    "repo": "tehguitarist/NoAmp-Low-Rider-DI",
-   "stars": 41,
+   "stars": 42,
    "license": "AGPL-3.0",
    "version": "v1.0.4",
    "download": {
@@ -2929,6 +2941,36 @@
      "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip",
      "name": "NoAmpLowRiderDI-Windows-v1.0.4.zip",
      "size": 20742448,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "DeepFilterNet3 VST3",
+   "vendor": "Shuichi346",
+   "kind": "effect",
+   "about": "This is a VST3 plugin that uses the DeepFilterNet3 neural network for high-quality noise suppression.",
+   "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
+   "repo": "Shuichi346/DeepFilterNet3-VST3",
+   "stars": 41,
+   "license": "MIT",
+   "version": "v0.7.0",
+   "download": {
+    "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
+    "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
+    "size": 88209537,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
+     "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
+     "size": 88209537,
      "type": "zip"
     }
    },
