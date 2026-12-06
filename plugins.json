@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:17:11Z",
+ "updated": "2026-12-06T14:21:30Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7009,
+   "stars": 7011,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3607,
+   "stars": 3637,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1100,
+   "stars": 1104,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -482,7 +482,7 @@
    "about": "automatic mastering plugin for live streaming, podcasts and internet radio.",
    "url": "https://github.com/trummerschlunk/master_me",
    "repo": "trummerschlunk/master_me",
-   "stars": 768,
+   "stars": 769,
    "license": "GPL-3.0",
    "version": "1.3.1",
    "download": {
@@ -584,7 +584,7 @@
    "about": "A JUCE plugin for broadband noise reduction",
    "url": "https://github.com/lucianodato/noise-repellent",
    "repo": "lucianodato/noise-repellent",
-   "stars": 581,
+   "stars": 582,
    "license": null,
    "version": "v0.4.1",
    "download": {
@@ -655,7 +655,7 @@
    "about": "A soundfont editor for quickly designing musical instruments.",
    "url": "https://www.polyphone.io",
    "repo": "davy7125/polyphone",
-   "stars": 491,
+   "stars": 492,
    "license": "GPL-3.0",
    "version": "2.7.3",
    "download": {
@@ -692,7 +692,7 @@
    "about": "Audio plugin for custom MP3 distortion and digital glitches",
    "url": "https://github.com/ArdenButterfield/Maim",
    "repo": "ArdenButterfield/Maim",
-   "stars": 391,
+   "stars": 392,
    "license": "GPL-3.0",
    "version": "v1.1.1",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 355,
+   "stars": 356,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -776,7 +776,7 @@
    "about": "Collection of LADSPA/LV2/VST/JACK audio plugins for high-quality processing",
    "url": "http://www.zamaudio.com/?p=976",
    "repo": "zamaudio/zam-plugins",
-   "stars": 327,
+   "stars": 328,
    "license": "GPL-2.0",
    "version": "4.5",
    "download": {
@@ -811,7 +811,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 324,
+   "stars": 325,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -853,7 +853,7 @@
    "about": "Convolution reverb with pre and post modulation",
    "url": "https://github.com/tiagolr/reevr",
    "repo": "tiagolr/reevr",
-   "stars": 306,
+   "stars": 307,
    "license": "GPL-3.0",
    "version": "v1.4.0",
    "download": {
@@ -894,7 +894,7 @@
    "about": "dynamic range processor plugin",
    "url": "https://zl-audio.github.io/plugins/zlcompressor/",
    "repo": "ZL-Audio/ZLCompressor",
-   "stars": 240,
+   "stars": 242,
    "license": "AGPL-3.0",
    "version": "0.6.1",
    "download": {
@@ -966,7 +966,7 @@
    "about": "Just a Sample is a modern, open-source audio sampler",
    "url": "https://bobona.github.io/just-a-sample/",
    "repo": "BOBONA/Just-a-Sample",
-   "stars": 230,
+   "stars": 231,
    "license": "MIT",
    "version": "v1.3-latest",
    "download": {
@@ -1063,13 +1063,54 @@
    "source": "github"
   },
   {
+   "name": "BananaV",
+   "vendor": "acasoq-web",
+   "kind": "effect",
+   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
+   "url": "https://bananav-editor.github.io/",
+   "repo": "acasoq-web/BananaV",
+   "stars": 212,
+   "license": "GPL-3.0",
+   "version": "v0.4.0",
+   "download": {
+    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+    "name": "BananaV-0.4.0-macos-universal.dmg",
+    "size": 66958550,
+    "type": "dmg"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
+     "name": "BananaV-0.4.0-linux-x64-docs.zip",
+     "size": 135210,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+     "name": "BananaV-0.4.0-macos-universal.dmg",
+     "size": 66958550,
+     "type": "dmg"
+    },
+    "windows": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
+     "name": "BananaV-0.4.0-windows-x64.zip",
+     "size": 21176121,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Ultramaster Kr106",
    "vendor": "kayrockscreenprinting",
    "kind": "instrument",
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 209,
+   "stars": 210,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1140,7 +1181,7 @@
    "about": "Ratatouille is a Neural Model loader and mixer for Linux/Windows",
    "url": "https://github.com/brummer10/Ratatouille.lv2",
    "repo": "brummer10/Ratatouille.lv2",
-   "stars": 199,
+   "stars": 200,
    "license": "BSD-3-Clause",
    "version": "v0.9.12",
    "download": null,
@@ -1164,7 +1205,7 @@
    "about": "Terminal based project management",
    "url": "https://kanban.rs",
    "repo": "kanban-rs/kanban",
-   "stars": 198,
+   "stars": 199,
    "license": "Apache-2.0",
    "version": "v0.13.1",
    "download": null,
@@ -1337,7 +1378,7 @@
    "about": "A Dual Delay with more features than it should",
    "url": "https://github.com/tiagolr/qdelay",
    "repo": "tiagolr/qdelay",
-   "stars": 170,
+   "stars": 171,
    "license": "GPL-3.0",
    "version": "v1.2.3",
    "download": {
@@ -1378,7 +1419,7 @@
    "about": "splitter plugin",
    "url": "https://zl-audio.github.io/plugins/zlsplitter/",
    "repo": "ZL-Audio/ZLSplitter",
-   "stars": 170,
+   "stars": 171,
    "license": "AGPL-3.0",
    "version": "0.4.0",
    "download": {
@@ -1698,47 +1739,6 @@
    "source": "github"
   },
   {
-   "name": "BananaV",
-   "vendor": "acasoq-web",
-   "kind": "effect",
-   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
-   "url": "https://bananav-editor.github.io/",
-   "repo": "acasoq-web/BananaV",
-   "stars": 124,
-   "license": "GPL-3.0",
-   "version": "v0.4.0",
-   "download": {
-    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-    "name": "BananaV-0.4.0-macos-universal.dmg",
-    "size": 66958550,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
-     "name": "BananaV-0.4.0-linux-x64-docs.zip",
-     "size": 135210,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-     "name": "BananaV-0.4.0-macos-universal.dmg",
-     "size": 66958550,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
-     "name": "BananaV-0.4.0-windows-x64.zip",
-     "size": 21176121,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Owmb",
    "vendor": "samplaman",
    "kind": "effect",
@@ -1780,7 +1780,7 @@
    "about": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
    "url": "https://dimethoxy.com",
    "repo": "Dimethoxy/Plasma",
-   "stars": 119,
+   "stars": 120,
    "license": "AGPL-3.0",
    "version": "v1.2.1",
    "download": {
@@ -2033,13 +2033,50 @@
    "source": "github"
   },
   {
+   "name": "Freedj 3000",
+   "vendor": "audiodestrukt",
+   "kind": "effect",
+   "about": "Open-hardware DJ deck",
+   "url": "https://audiodestrukt.github.io/freedj-3000/",
+   "repo": "audiodestrukt/freedj-3000",
+   "stars": 97,
+   "license": "GPL-2.0",
+   "version": "v0.3.41",
+   "download": {
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
+    "name": "OpenDeck-0.3.41-macos-universal.zip",
+    "size": 25137602,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
+     "name": "OpenDeck-0.3.41-macos-universal.zip",
+     "size": 25137602,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-windows-x64.zip",
+     "name": "OpenDeck-0.3.41-windows-x64.zip",
+     "size": 18321044,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "ZLSpectrumEqualizer",
    "vendor": "ZL-Audio",
    "kind": "effect",
    "about": "dynamic spectrum equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlspeceq/",
    "repo": "ZL-Audio/ZLSpectrumEqualizer",
-   "stars": 94,
+   "stars": 96,
    "license": "AGPL-3.0",
    "version": "0.1.2",
    "download": {
@@ -2154,50 +2191,13 @@
    "source": "github"
   },
   {
-   "name": "Freedj 3000",
-   "vendor": "audiodestrukt",
-   "kind": "effect",
-   "about": "Open-hardware DJ deck",
-   "url": "https://audiodestrukt.github.io/freedj-3000/",
-   "repo": "audiodestrukt/freedj-3000",
-   "stars": 85,
-   "license": "GPL-2.0",
-   "version": "v0.3.41",
-   "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
-    "name": "OpenDeck-0.3.41-macos-universal.zip",
-    "size": 25137602,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
-     "name": "OpenDeck-0.3.41-macos-universal.zip",
-     "size": 25137602,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-windows-x64.zip",
-     "name": "OpenDeck-0.3.41-windows-x64.zip",
-     "size": 18321044,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Overtonium",
    "vendor": "benjamindehli",
    "kind": "instrument",
    "about": "32-partial additive synthesizer laid out like a 32-channel mixer. Every channel is one sine oscillator locked to a harmonic of the played note, and every channe",
    "url": "https://benjamindehli.github.io/overtonium/",
    "repo": "benjamindehli/overtonium",
-   "stars": 84,
+   "stars": 85,
    "license": "AGPL-3.0",
    "version": "v1.19.0",
    "download": {
@@ -2239,7 +2239,7 @@
    "about": "A VST / VST3 / AU / LV2 / CLAP Reverb Plugin",
    "url": "https://kushview.net/plugins/roboverb",
    "repo": "kushview/roboverb",
-   "stars": 82,
+   "stars": 83,
    "license": "GPL-3.0",
    "version": "1.1.0",
    "download": {
@@ -2345,9 +2345,9 @@
    "license": "AGPL-3.0",
    "version": "v0.6.1",
    "download": {
-    "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-macos-standalone.zip",
-    "name": "GRM-Guitar-macos-standalone.zip",
-    "size": 7831921,
+    "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-macos-vst3.zip",
+    "name": "GRM-Guitar-macos-vst3.zip",
+    "size": 7517872,
     "type": "zip"
    },
    "downloads": {
@@ -2358,9 +2358,9 @@
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-macos-standalone.zip",
-     "name": "GRM-Guitar-macos-standalone.zip",
-     "size": 7831921,
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-macos-vst3.zip",
+     "name": "GRM-Guitar-macos-vst3.zip",
+     "size": 7517872,
      "type": "zip"
     },
     "windows": {
@@ -2685,9 +2685,9 @@
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-linux-clap-Release.zip",
-     "name": "FireflySynth2-linux-clap-Release.zip",
-     "size": 13303820,
+     "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.8/FireflySynth2-linux-vst3-Release.zip",
+     "name": "FireflySynth2-linux-vst3-Release.zip",
+     "size": 13340146,
      "type": "zip"
     },
     "mac": {
@@ -2782,37 +2782,13 @@
    "source": "github"
   },
   {
-   "name": "Ssher Rs",
-   "vendor": "poneding",
-   "kind": "effect",
-   "about": "ssher is an easy-to-use command line tool for connecting to remote servers.",
-   "url": "http://ssher-rs.pding.top/",
-   "repo": "poneding/ssher-rs",
-   "stars": 45,
-   "license": "Apache-2.0",
-   "version": "v0.5.2",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/poneding/ssher-rs/releases/download/v0.5.2/ssher_v0.5.2_windows_amd64.zip",
-     "name": "ssher_v0.5.2_windows_amd64.zip",
-     "size": 2541058,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "CLAP"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Vfd Plugin Suite",
    "vendor": "vividfeverdreams",
    "kind": "effect",
    "about": "Six free, open-source bass-music audio plug-ins (VST3/AU, Mac + Windows) by Vivid Fever Dreams, built with JUCE",
    "url": "https://www.vividfeverdreams.xyz",
    "repo": "vividfeverdreams/vfd-plugin-suite",
-   "stars": 44,
+   "stars": 45,
    "license": "AGPL-3.0",
    "version": "v1.6.6",
    "download": {
@@ -2842,6 +2818,72 @@
    "source": "github"
   },
   {
+   "name": "Ssher Rs",
+   "vendor": "poneding",
+   "kind": "effect",
+   "about": "ssher is an easy-to-use command line tool for connecting to remote servers.",
+   "url": "http://ssher-rs.pding.top/",
+   "repo": "poneding/ssher-rs",
+   "stars": 45,
+   "license": "Apache-2.0",
+   "version": "v0.5.2",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/poneding/ssher-rs/releases/download/v0.5.2/ssher_v0.5.2_windows_amd64.zip",
+     "name": "ssher_v0.5.2_windows_amd64.zip",
+     "size": 2541058,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "CLAP"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "REV 246",
+   "vendor": "tehguitarist",
+   "kind": "effect",
+   "about": "EMT 246 inspired digital reverb plugin",
+   "url": "https://github.com/tehguitarist/REV-246",
+   "repo": "tehguitarist/REV-246",
+   "stars": 43,
+   "license": "AGPL-3.0",
+   "version": "plugin-v1.0.3",
+   "download": {
+    "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-v1.0.3.zip",
+    "name": "REV246-macOS-v1.0.3.zip",
+    "size": 9911549,
+    "type": "zip"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Linux-v1.0.3.zip",
+     "name": "REV246-Linux-v1.0.3.zip",
+     "size": 11535974,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-v1.0.3.zip",
+     "name": "REV246-macOS-v1.0.3.zip",
+     "size": 9911549,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Windows-v1.0.3.zip",
+     "name": "REV246-Windows-v1.0.3.zip",
+     "size": 6721682,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "MicVST",
    "vendor": "philipz794",
    "kind": "effect",
@@ -2858,48 +2900,6 @@
      "name": "MicVST.exe",
      "size": 9220608,
      "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "REV 246",
-   "vendor": "tehguitarist",
-   "kind": "effect",
-   "about": "EMT 246 inspired digital reverb plugin",
-   "url": "https://github.com/tehguitarist/REV-246",
-   "repo": "tehguitarist/REV-246",
-   "stars": 42,
-   "license": "AGPL-3.0",
-   "version": "plugin-v1.0.3",
-   "download": {
-    "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip",
-    "name": "REV246-macOS-Universal-v1.0.3.zip",
-    "size": 20307216,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Linux-v1.0.3.zip",
-     "name": "REV246-Linux-v1.0.3.zip",
-     "size": 11535974,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-Universal-v1.0.3.zip",
-     "name": "REV246-macOS-Universal-v1.0.3.zip",
-     "size": 20307216,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Windows-v1.0.3.zip",
-     "name": "REV246-Windows-v1.0.3.zip",
-     "size": 6721682,
-     "type": "zip"
     }
    },
    "formats": [
