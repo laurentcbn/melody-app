@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:21:30Z",
+ "updated": "2026-12-07T16:55:34Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7011,
+   "stars": 7016,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3637,
+   "stars": 3659,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1104,
+   "stars": 1105,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -584,7 +584,7 @@
    "about": "A JUCE plugin for broadband noise reduction",
    "url": "https://github.com/lucianodato/noise-repellent",
    "repo": "lucianodato/noise-repellent",
-   "stars": 582,
+   "stars": 583,
    "license": null,
    "version": "v0.4.1",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 356,
+   "stars": 357,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -811,7 +811,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 325,
+   "stars": 326,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -879,6 +879,47 @@
      "url": "https://github.com/tiagolr/reevr/releases/download/v1.4.0/reevr-win-v1.4.0.zip",
      "name": "reevr-win-v1.4.0.zip",
      "size": 7730204,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "BananaV",
+   "vendor": "acasoq-web",
+   "kind": "effect",
+   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
+   "url": "https://bananav-editor.github.io/",
+   "repo": "acasoq-web/BananaV",
+   "stars": 263,
+   "license": "GPL-3.0",
+   "version": "v0.4.0",
+   "download": {
+    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+    "name": "BananaV-0.4.0-macos-universal.dmg",
+    "size": 66958550,
+    "type": "dmg"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
+     "name": "BananaV-0.4.0-linux-x64-docs.zip",
+     "size": 135210,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+     "name": "BananaV-0.4.0-macos-universal.dmg",
+     "size": 66958550,
+     "type": "dmg"
+    },
+    "windows": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
+     "name": "BananaV-0.4.0-windows-x64.zip",
+     "size": 21176121,
      "type": "zip"
     }
    },
@@ -1059,47 +1100,6 @@
    "formats": [
     "VST3",
     "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "BananaV",
-   "vendor": "acasoq-web",
-   "kind": "effect",
-   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
-   "url": "https://bananav-editor.github.io/",
-   "repo": "acasoq-web/BananaV",
-   "stars": 212,
-   "license": "GPL-3.0",
-   "version": "v0.4.0",
-   "download": {
-    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-    "name": "BananaV-0.4.0-macos-universal.dmg",
-    "size": 66958550,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
-     "name": "BananaV-0.4.0-linux-x64-docs.zip",
-     "size": 135210,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-     "name": "BananaV-0.4.0-macos-universal.dmg",
-     "size": 66958550,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
-     "name": "BananaV-0.4.0-windows-x64.zip",
-     "size": 21176121,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3"
    ],
    "source": "github"
   },
@@ -1378,7 +1378,7 @@
    "about": "A Dual Delay with more features than it should",
    "url": "https://github.com/tiagolr/qdelay",
    "repo": "tiagolr/qdelay",
-   "stars": 171,
+   "stars": 172,
    "license": "GPL-3.0",
    "version": "v1.2.3",
    "download": {
@@ -1419,7 +1419,7 @@
    "about": "splitter plugin",
    "url": "https://zl-audio.github.io/plugins/zlsplitter/",
    "repo": "ZL-Audio/ZLSplitter",
-   "stars": 171,
+   "stars": 172,
    "license": "AGPL-3.0",
    "version": "0.4.0",
    "download": {
@@ -1563,7 +1563,7 @@
    "about": "A MIDI driven, performance oriented, versatile synthesizer.",
    "url": "https://attilammagyar.github.io/js80p/",
    "repo": "attilammagyar/js80p",
-   "stars": 148,
+   "stars": 150,
    "license": "GPL-3.0",
    "version": "v4.1.1",
    "download": {
@@ -1605,7 +1605,7 @@
    "about": "LV2/VSTi drum machine that can use Hydrogen, SFZ, and own drumkit formats",
    "url": "https://psemiletov.github.io/drumlabooh/",
    "repo": "psemiletov/drumlabooh",
-   "stars": 146,
+   "stars": 147,
    "license": "GPL-3.0",
    "version": "14.2.0",
    "download": null,
@@ -1745,26 +1745,26 @@
    "about": "open wav media browser",
    "url": "https://samplaman.github.io/owmb/",
    "repo": "samplaman/owmb",
-   "stars": 121,
+   "stars": 123,
    "license": null,
    "version": "1.0.0",
    "download": {
-    "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
-    "name": "OWMB-macOS-Universal-Installer.dmg",
-    "size": 52079641,
+    "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal.dmg",
+    "name": "OWMB-macOS-Universal.dmg",
+    "size": 52119530,
     "type": "dmg"
    },
    "downloads": {
     "windows": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
      "name": "OWMB-Windows-11-x64.zip",
-     "size": 10227114,
+     "size": 10236984,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
-     "name": "OWMB-macOS-Universal-Installer.dmg",
-     "size": 52079641,
+     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal.dmg",
+     "name": "OWMB-macOS-Universal.dmg",
+     "size": 52119530,
      "type": "dmg"
     }
    },
@@ -1991,6 +1991,43 @@
    "source": "github"
   },
   {
+   "name": "Freedj 3000",
+   "vendor": "audiodestrukt",
+   "kind": "effect",
+   "about": "Open-hardware DJ deck",
+   "url": "https://audiodestrukt.github.io/freedj-3000/",
+   "repo": "audiodestrukt/freedj-3000",
+   "stars": 102,
+   "license": "GPL-2.0",
+   "version": "v0.3.42",
+   "download": {
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.42/OpenDeck-0.3.42-macos-universal.zip",
+    "name": "OpenDeck-0.3.42-macos-universal.zip",
+    "size": 25140671,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.42/OpenDeck-0.3.42-macos-universal.zip",
+     "name": "OpenDeck-0.3.42-macos-universal.zip",
+     "size": 25140671,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.42/OpenDeck-0.3.42-plugin-windows-x64.zip",
+     "name": "OpenDeck-0.3.42-plugin-windows-x64.zip",
+     "size": 16962206,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "XenRoll",
    "vendor": "Ankalot",
    "kind": "instrument",
@@ -2028,43 +2065,6 @@
    },
    "formats": [
     "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Freedj 3000",
-   "vendor": "audiodestrukt",
-   "kind": "effect",
-   "about": "Open-hardware DJ deck",
-   "url": "https://audiodestrukt.github.io/freedj-3000/",
-   "repo": "audiodestrukt/freedj-3000",
-   "stars": 97,
-   "license": "GPL-2.0",
-   "version": "v0.3.41",
-   "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
-    "name": "OpenDeck-0.3.41-macos-universal.zip",
-    "size": 25137602,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-macos-universal.zip",
-     "name": "OpenDeck-0.3.41-macos-universal.zip",
-     "size": 25137602,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.41/OpenDeck-0.3.41-windows-x64.zip",
-     "name": "OpenDeck-0.3.41-windows-x64.zip",
-     "size": 18321044,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -2149,6 +2149,48 @@
    "source": "github"
   },
   {
+   "name": "Overtonium",
+   "vendor": "benjamindehli",
+   "kind": "instrument",
+   "about": "32-partial additive synthesizer laid out like a 32-channel mixer. Every channel is one sine oscillator locked to a harmonic of the played note, and every channe",
+   "url": "https://benjamindehli.github.io/overtonium/",
+   "repo": "benjamindehli/overtonium",
+   "stars": 87,
+   "license": "AGPL-3.0",
+   "version": "v1.19.0",
+   "download": {
+    "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-macOS.zip",
+    "name": "Overtonium-v1.19.0-macOS.zip",
+    "size": 25274747,
+    "type": "zip"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Linux.zip",
+     "name": "Overtonium-v1.19.0-Linux.zip",
+     "size": 14547560,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-macOS.zip",
+     "name": "Overtonium-v1.19.0-macOS.zip",
+     "size": 25274747,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Windows.zip",
+     "name": "Overtonium-v1.19.0-Windows.zip",
+     "size": 12024655,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "PerceptoMap",
    "vendor": "hqrrr",
    "kind": "effect",
@@ -2181,48 +2223,6 @@
      "url": "https://github.com/hqrrr/PerceptoMap/releases/download/v0.18.2/PerceptoMap_vst3_v0.18.2_windows_x64.zip",
      "name": "PerceptoMap_vst3_v0.18.2_windows_x64.zip",
      "size": 2717837,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Overtonium",
-   "vendor": "benjamindehli",
-   "kind": "instrument",
-   "about": "32-partial additive synthesizer laid out like a 32-channel mixer. Every channel is one sine oscillator locked to a harmonic of the played note, and every channe",
-   "url": "https://benjamindehli.github.io/overtonium/",
-   "repo": "benjamindehli/overtonium",
-   "stars": 85,
-   "license": "AGPL-3.0",
-   "version": "v1.19.0",
-   "download": {
-    "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-macOS.zip",
-    "name": "Overtonium-v1.19.0-macOS.zip",
-    "size": 25274747,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Linux.zip",
-     "name": "Overtonium-v1.19.0-Linux.zip",
-     "size": 14547560,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-macOS.zip",
-     "name": "Overtonium-v1.19.0-macOS.zip",
-     "size": 25274747,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Windows.zip",
-     "name": "Overtonium-v1.19.0-Windows.zip",
-     "size": 12024655,
      "type": "zip"
     }
    },
@@ -2341,7 +2341,7 @@
    "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
    "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
    "repo": "innermost47/grm-guitar-vst",
-   "stars": 74,
+   "stars": 75,
    "license": "AGPL-3.0",
    "version": "v0.6.1",
    "download": {
@@ -2352,9 +2352,9 @@
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-linux-clap.zip",
-     "name": "GRM-Guitar-linux-clap.zip",
-     "size": 4681994,
+     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.6.1/GRM-Guitar-linux-vst3.zip",
+     "name": "GRM-Guitar-linux-vst3.zip",
+     "size": 4747169,
      "type": "zip"
     },
     "mac": {
@@ -2643,31 +2643,6 @@
    "source": "github"
   },
   {
-   "name": "Niner",
-   "vendor": "hyperfocusdsp",
-   "kind": "instrument",
-   "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
-   "url": "https://github.com/hyperfocusdsp/niner",
-   "repo": "hyperfocusdsp/niner",
-   "stars": 47,
-   "license": "GPL-3.0",
-   "version": "v1.0.1",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/hyperfocusdsp/niner/releases/download/v1.0.1/niner-windows-x86_64.zip",
-     "name": "niner-windows-x86_64.zip",
-     "size": 22861704,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Firefly Synth 2",
    "vendor": "sjoerdvankreel",
    "kind": "instrument",
@@ -2705,6 +2680,31 @@
    },
    "formats": [
     "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Niner",
+   "vendor": "hyperfocusdsp",
+   "kind": "instrument",
+   "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
+   "url": "https://github.com/hyperfocusdsp/niner",
+   "repo": "hyperfocusdsp/niner",
+   "stars": 47,
+   "license": "GPL-3.0",
+   "version": "v1.0.1",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/hyperfocusdsp/niner/releases/download/v1.0.1/niner-windows-x86_64.zip",
+     "name": "niner-windows-x86_64.zip",
+     "size": 22861704,
+     "type": "zip"
+    }
+   },
+   "formats": [
     "CLAP",
     "AU"
    ],
