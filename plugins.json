@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:41:58Z",
+ "updated": "2026-12-13T19:53:24Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7030,
+   "stars": 7031,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3694,
+   "stars": 3702,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1116,
+   "stars": 1117,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -518,7 +518,7 @@
    "about": "A physically modeled synth",
    "url": "https://github.com/tiagolr/ripplerx",
    "repo": "tiagolr/ripplerx",
-   "stars": 680,
+   "stars": 681,
    "license": "GPL-3.0",
    "version": "v1.5.20",
    "download": {
@@ -586,24 +586,24 @@
    "repo": "lucianodato/noise-repellent",
    "stars": 585,
    "license": null,
-   "version": "v0.4.1",
+   "version": "v0.5.0",
    "download": {
-    "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.4.1/noise-repellent-macOS-Universal-0.4.1.zip",
-    "name": "noise-repellent-macOS-Universal-0.4.1.zip",
-    "size": 17610215,
+    "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.5.0/noise-repellent-macOS-Universal-0.5.0.zip",
+    "name": "noise-repellent-macOS-Universal-0.5.0.zip",
+    "size": 17677398,
     "type": "zip"
    },
    "downloads": {
     "mac": {
-     "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.4.1/noise-repellent-macOS-Universal-0.4.1.zip",
-     "name": "noise-repellent-macOS-Universal-0.4.1.zip",
-     "size": 17610215,
+     "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.5.0/noise-repellent-macOS-Universal-0.5.0.zip",
+     "name": "noise-repellent-macOS-Universal-0.5.0.zip",
+     "size": 17677398,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.4.1/noise-repellent-windows-x64-0.4.1.zip",
-     "name": "noise-repellent-windows-x64-0.4.1.zip",
-     "size": 3950960,
+     "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.5.0/noise-repellent-windows-x64-0.5.0.zip",
+     "name": "noise-repellent-windows-x64-0.5.0.zip",
+     "size": 4025567,
      "type": "zip"
     }
    },
@@ -655,7 +655,7 @@
    "about": "A soundfont editor for quickly designing musical instruments.",
    "url": "https://www.polyphone.io",
    "repo": "davy7125/polyphone",
-   "stars": 492,
+   "stars": 493,
    "license": "GPL-3.0",
    "version": "2.7.3",
    "download": {
@@ -776,7 +776,7 @@
    "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
    "url": "https://bananav-editor.github.io/",
    "repo": "acasoq-web/BananaV",
-   "stars": 349,
+   "stars": 359,
    "license": "GPL-3.0",
    "version": "v0.4.0",
    "download": {
@@ -817,7 +817,7 @@
    "about": "Collection of LADSPA/LV2/VST/JACK audio plugins for high-quality processing",
    "url": "http://www.zamaudio.com/?p=976",
    "repo": "zamaudio/zam-plugins",
-   "stars": 329,
+   "stars": 330,
    "license": "GPL-2.0",
    "version": "4.5",
    "download": {
@@ -1207,18 +1207,59 @@
    "repo": "kanban-rs/kanban",
    "stars": 199,
    "license": "Apache-2.0",
-   "version": "v0.13.1",
+   "version": "v0.13.2",
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/kanban-rs/kanban/releases/download/v0.13.1/kanban-v0.13.1-x86_64-pc-windows-msvc.zip",
-     "name": "kanban-v0.13.1-x86_64-pc-windows-msvc.zip",
-     "size": 13303616,
+     "url": "https://github.com/kanban-rs/kanban/releases/download/v0.13.2/kanban-v0.13.2-x86_64-pc-windows-msvc.zip",
+     "name": "kanban-v0.13.2-x86_64-pc-windows-msvc.zip",
+     "size": 13302641,
      "type": "zip"
     }
    },
    "formats": [
     "CLAP"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Schrammel OJD",
+   "vendor": "JanosGit",
+   "kind": "effect",
+   "about": "Audio plugin model of a modern classic guitar overdrive Pedal",
+   "url": "https://schrammel.io",
+   "repo": "JanosGit/Schrammel_OJD",
+   "stars": 197,
+   "license": "GPL-3.0",
+   "version": "0.9.9",
+   "download": {
+    "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-mac.zip",
+    "name": "OJD-installer-mac.zip",
+    "size": 44736644,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-mac.zip",
+     "name": "OJD-installer-mac.zip",
+     "size": 44736644,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-windows.zip",
+     "name": "OJD-installer-windows.zip",
+     "size": 23570477,
+     "type": "zip"
+    },
+    "linux": {
+     "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-linux.zip",
+     "name": "OJD-linux.zip",
+     "size": 11001922,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
    ],
    "source": "github"
   },
@@ -1271,7 +1312,7 @@
    "about": "Minimal, blazing fast npm scripts runner",
    "url": "https://github.com/ryanccn/nrr",
    "repo": "ryanccn/nrr",
-   "stars": 178,
+   "stars": 177,
    "license": "GPL-3.0",
    "version": "v0.11.0",
    "download": {
@@ -1312,7 +1353,7 @@
    "about": "A Dual Delay with more features than it should",
    "url": "https://github.com/tiagolr/qdelay",
    "repo": "tiagolr/qdelay",
-   "stars": 174,
+   "stars": 176,
    "license": "GPL-3.0",
    "version": "v1.2.3",
    "download": {
@@ -1780,7 +1821,7 @@
    "about": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
    "url": "https://dimethoxy.com",
    "repo": "Dimethoxy/Plasma",
-   "stars": 122,
+   "stars": 123,
    "license": "AGPL-3.0",
    "version": "v1.2.1",
    "download": {
@@ -1899,26 +1940,26 @@
    "about": "Open-hardware DJ deck",
    "url": "https://audiodestrukt.github.io/freedj-3000/",
    "repo": "audiodestrukt/freedj-3000",
-   "stars": 114,
+   "stars": 115,
    "license": "GPL-2.0",
-   "version": "v0.3.45",
+   "version": "v1.0.0",
    "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.45/OpenDeck-0.3.45-plugin-macos-universal.zip",
-    "name": "OpenDeck-0.3.45-plugin-macos-universal.zip",
-    "size": 30385164,
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
+    "name": "OpenDeck-1.0.0-macos-universal.zip",
+    "size": 25377983,
     "type": "zip"
    },
    "downloads": {
     "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.45/OpenDeck-0.3.45-plugin-macos-universal.zip",
-     "name": "OpenDeck-0.3.45-plugin-macos-universal.zip",
-     "size": 30385164,
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
+     "name": "OpenDeck-1.0.0-macos-universal.zip",
+     "size": 25377983,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v0.3.45/OpenDeck-0.3.45-plugin-windows-x64.zip",
-     "name": "OpenDeck-0.3.45-plugin-windows-x64.zip",
-     "size": 17099402,
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-windows-x64.zip",
+     "name": "OpenDeck-1.0.0-windows-x64.zip",
+     "size": 18449707,
      "type": "zip"
     }
    },
@@ -1997,7 +2038,7 @@
    "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
    "url": "https://astramusic.dev/prism",
    "repo": "Boof2015/prism",
-   "stars": 107,
+   "stars": 108,
    "license": "GPL-3.0",
    "version": "v0.5.0",
    "download": {
@@ -2034,7 +2075,7 @@
    "about": "dynamic spectrum equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlspeceq/",
    "repo": "ZL-Audio/ZLSpectrumEqualizer",
-   "stars": 100,
+   "stars": 101,
    "license": "AGPL-3.0",
    "version": "0.1.2",
    "download": {
@@ -2155,7 +2196,7 @@
    "about": "32-partial additive synthesizer laid out like a 32-channel mixer. Every channel is one sine oscillator locked to a harmonic of the played note, and every channe",
    "url": "https://benjamindehli.github.io/overtonium/",
    "repo": "benjamindehli/overtonium",
-   "stars": 89,
+   "stars": 90,
    "license": "AGPL-3.0",
    "version": "v1.19.0",
    "download": {
@@ -2915,7 +2956,7 @@
    "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
    "url": "https://github.com/Loursy/AmpForge",
    "repo": "Loursy/AmpForge",
-   "stars": 43,
+   "stars": 44,
    "license": "GPL-3.0",
    "version": "v0.6.0",
    "download": {
@@ -3049,6 +3090,49 @@
    },
    "formats": [
     "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Hypercut",
+   "vendor": "hexamorphical",
+   "kind": "instrument",
+   "about": "Real-time audio slicer, spectral pitchmapping and trance gate running inside a complex sequencer (VST3 / CLAP / LV2 / VST2 / JACK).",
+   "url": "https://github.com/hexamorphical/hypercut",
+   "repo": "hexamorphical/hypercut",
+   "stars": 40,
+   "license": "GPL-3.0",
+   "version": "v0.4",
+   "download": {
+    "url": "https://github.com/hexamorphical/hypercut/releases/download/v0.4/HyperCut-0.4-macos-universal.zip",
+    "name": "HyperCut-0.4-macos-universal.zip",
+    "size": 9515118,
+    "type": "zip"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/hexamorphical/hypercut/releases/download/v0.4/HyperCut-0.4-linux-x86_64.zip",
+     "name": "HyperCut-0.4-linux-x86_64.zip",
+     "size": 5206275,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/hexamorphical/hypercut/releases/download/v0.4/HyperCut-0.4-macos-universal.zip",
+     "name": "HyperCut-0.4-macos-universal.zip",
+     "size": 9515118,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/hexamorphical/hypercut/releases/download/v0.4/HyperCut-0.4-windows-x64.zip",
+     "name": "HyperCut-0.4-windows-x64.zip",
+     "size": 8544721,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
     "AU"
    ],
    "source": "github"
