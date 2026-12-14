@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:53:24Z",
+ "updated": "2026-12-14T22:27:32Z",
  "plugins": [
   {
    "name": "Vital",
@@ -41,9 +41,9 @@
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
-     "name": "surge-xt-win64-1.3.4-pluginsonly.zip",
-     "size": 49093875,
+     "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-portable-install.zip",
+     "name": "surge-xt-win64-1.3.4-portable-install.zip",
+     "size": 301759660,
      "type": "zip"
     }
    }
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3702,
+   "stars": 3708,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -518,7 +518,7 @@
    "about": "A physically modeled synth",
    "url": "https://github.com/tiagolr/ripplerx",
    "repo": "tiagolr/ripplerx",
-   "stars": 681,
+   "stars": 682,
    "license": "GPL-3.0",
    "version": "v1.5.20",
    "download": {
@@ -657,24 +657,24 @@
    "repo": "davy7125/polyphone",
    "stars": 493,
    "license": "GPL-3.0",
-   "version": "2.7.3",
+   "version": "2.7.4",
    "download": {
-    "url": "https://github.com/davy7125/polyphone/releases/download/2.7.3/Polyphone-plugin_2.7.3-macOS_12.zip",
-    "name": "Polyphone-plugin_2.7.3-macOS_12.zip",
-    "size": 15120744,
+    "url": "https://github.com/davy7125/polyphone/releases/download/2.7.4/Polyphone-plugin_2.7.4-macOS_12.zip",
+    "name": "Polyphone-plugin_2.7.4-macOS_12.zip",
+    "size": 15107419,
     "type": "zip"
    },
    "downloads": {
     "mac": {
-     "url": "https://github.com/davy7125/polyphone/releases/download/2.7.3/Polyphone-plugin_2.7.3-macOS_12.zip",
-     "name": "Polyphone-plugin_2.7.3-macOS_12.zip",
-     "size": 15120744,
+     "url": "https://github.com/davy7125/polyphone/releases/download/2.7.4/Polyphone-plugin_2.7.4-macOS_12.zip",
+     "name": "Polyphone-plugin_2.7.4-macOS_12.zip",
+     "size": 15107419,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/davy7125/polyphone/releases/download/2.7.3/Polyphone_2.7.3-windows_x64-portable.zip",
-     "name": "Polyphone_2.7.3-windows_x64-portable.zip",
-     "size": 22950555,
+     "url": "https://github.com/davy7125/polyphone/releases/download/2.7.4/Polyphone-plugin_2.7.4-windows_x64.zip",
+     "name": "Polyphone-plugin_2.7.4-windows_x64.zip",
+     "size": 13339289,
      "type": "zip"
     }
    },
@@ -728,13 +728,54 @@
    "source": "github"
   },
   {
+   "name": "BananaV",
+   "vendor": "acasoq-web",
+   "kind": "effect",
+   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
+   "url": "https://bananav-editor.github.io/",
+   "repo": "acasoq-web/BananaV",
+   "stars": 372,
+   "license": "GPL-3.0",
+   "version": "v0.4.0",
+   "download": {
+    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+    "name": "BananaV-0.4.0-macos-universal.dmg",
+    "size": 66958550,
+    "type": "dmg"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
+     "name": "BananaV-0.4.0-linux-x64-docs.zip",
+     "size": 135210,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+     "name": "BananaV-0.4.0-macos-universal.dmg",
+     "size": 66958550,
+     "type": "dmg"
+    },
+    "windows": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
+     "name": "BananaV-0.4.0-windows-x64.zip",
+     "size": 21176121,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
+   ],
+   "source": "github"
+  },
+  {
    "name": "INTERSECT",
    "vendor": "tucktuckg00se",
    "kind": "instrument",
    "about": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 359,
+   "stars": 360,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -766,47 +807,6 @@
    "formats": [
     "VST3",
     "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "BananaV",
-   "vendor": "acasoq-web",
-   "kind": "effect",
-   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
-   "url": "https://bananav-editor.github.io/",
-   "repo": "acasoq-web/BananaV",
-   "stars": 359,
-   "license": "GPL-3.0",
-   "version": "v0.4.0",
-   "download": {
-    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-    "name": "BananaV-0.4.0-macos-universal.dmg",
-    "size": 66958550,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
-     "name": "BananaV-0.4.0-linux-x64-docs.zip",
-     "size": 135210,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-     "name": "BananaV-0.4.0-macos-universal.dmg",
-     "size": 66958550,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
-     "name": "BananaV-0.4.0-windows-x64.zip",
-     "size": 21176121,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3"
    ],
    "source": "github"
   },
@@ -894,7 +894,7 @@
    "about": "Convolution reverb with pre and post modulation",
    "url": "https://github.com/tiagolr/reevr",
    "repo": "tiagolr/reevr",
-   "stars": 309,
+   "stars": 311,
    "license": "GPL-3.0",
    "version": "v1.4.0",
    "download": {
@@ -935,7 +935,7 @@
    "about": "dynamic range processor plugin",
    "url": "https://zl-audio.github.io/plugins/zlcompressor/",
    "repo": "ZL-Audio/ZLCompressor",
-   "stars": 246,
+   "stars": 247,
    "license": "AGPL-3.0",
    "version": "0.6.1",
    "download": {
@@ -1110,7 +1110,7 @@
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 212,
+   "stars": 214,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1151,7 +1151,7 @@
    "about": "Geonkick is a free software synthesizer capable of generating a wide range of percussive sounds, including kicks, snares, claps, hi-hats, shakers, and also uniq",
    "url": "https://quamplex.com/geonkick",
    "repo": "quamplex/geonkick",
-   "stars": 204,
+   "stars": 205,
    "license": "GPL-3.0",
    "version": "v3.9.2",
    "download": null,
@@ -1181,7 +1181,7 @@
    "about": "Ratatouille is a Neural Model loader and mixer for Linux/Windows",
    "url": "https://github.com/brummer10/Ratatouille.lv2",
    "repo": "brummer10/Ratatouille.lv2",
-   "stars": 200,
+   "stars": 201,
    "license": "BSD-3-Clause",
    "version": "v0.9.12",
    "download": null,
@@ -1270,7 +1270,7 @@
    "about": "Envelope based filter modulator",
    "url": "https://github.com/tiagolr/filtr",
    "repo": "tiagolr/filtr",
-   "stars": 186,
+   "stars": 187,
    "license": "AGPL-3.0",
    "version": "v1.3.0",
    "download": {
@@ -1302,6 +1302,47 @@
    "formats": [
     "VST3",
     "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Qdelay",
+   "vendor": "tiagolr",
+   "kind": "effect",
+   "about": "A Dual Delay with more features than it should",
+   "url": "https://github.com/tiagolr/qdelay",
+   "repo": "tiagolr/qdelay",
+   "stars": 177,
+   "license": "GPL-3.0",
+   "version": "v1.2.3",
+   "download": {
+    "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-macos-v1.2.3.zip",
+    "name": "qdelay-macos-v1.2.3.zip",
+    "size": 8877154,
+    "type": "zip"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-linux-v1.2.3.zip",
+     "name": "qdelay-linux-v1.2.3.zip",
+     "size": 5462344,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-macos-v1.2.3.zip",
+     "name": "qdelay-macos-v1.2.3.zip",
+     "size": 8877154,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-win-v1.2.3.zip",
+     "name": "qdelay-win-v1.2.3.zip",
+     "size": 3346241,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
    ],
    "source": "github"
   },
@@ -1343,47 +1384,6 @@
    },
    "formats": [
     "CLAP"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Qdelay",
-   "vendor": "tiagolr",
-   "kind": "effect",
-   "about": "A Dual Delay with more features than it should",
-   "url": "https://github.com/tiagolr/qdelay",
-   "repo": "tiagolr/qdelay",
-   "stars": 176,
-   "license": "GPL-3.0",
-   "version": "v1.2.3",
-   "download": {
-    "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-macos-v1.2.3.zip",
-    "name": "qdelay-macos-v1.2.3.zip",
-    "size": 8877154,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-linux-v1.2.3.zip",
-     "name": "qdelay-linux-v1.2.3.zip",
-     "size": 5462344,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-macos-v1.2.3.zip",
-     "name": "qdelay-macos-v1.2.3.zip",
-     "size": 8877154,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/tiagolr/qdelay/releases/download/v1.2.3/qdelay-win-v1.2.3.zip",
-     "name": "qdelay-win-v1.2.3.zip",
-     "size": 3346241,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3"
    ],
    "source": "github"
   },
@@ -1851,6 +1851,43 @@
    "source": "github"
   },
   {
+   "name": "Freedj 3000",
+   "vendor": "audiodestrukt",
+   "kind": "effect",
+   "about": "Open-hardware DJ deck",
+   "url": "https://audiodestrukt.github.io/freedj-3000/",
+   "repo": "audiodestrukt/freedj-3000",
+   "stars": 119,
+   "license": "GPL-2.0",
+   "version": "v1.0.0",
+   "download": {
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-macos-universal.zip",
+    "name": "OpenDeck-1.0.0-plugin-macos-universal.zip",
+    "size": 30487956,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-macos-universal.zip",
+     "name": "OpenDeck-1.0.0-plugin-macos-universal.zip",
+     "size": 30487956,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-windows-x64.zip",
+     "name": "OpenDeck-1.0.0-plugin-windows-x64.zip",
+     "size": 17153290,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Signalizer",
    "vendor": "jthorborg",
    "kind": "effect",
@@ -1934,43 +1971,6 @@
    "source": "github"
   },
   {
-   "name": "Freedj 3000",
-   "vendor": "audiodestrukt",
-   "kind": "effect",
-   "about": "Open-hardware DJ deck",
-   "url": "https://audiodestrukt.github.io/freedj-3000/",
-   "repo": "audiodestrukt/freedj-3000",
-   "stars": 115,
-   "license": "GPL-2.0",
-   "version": "v1.0.0",
-   "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
-    "name": "OpenDeck-1.0.0-macos-universal.zip",
-    "size": 25377983,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
-     "name": "OpenDeck-1.0.0-macos-universal.zip",
-     "size": 25377983,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-windows-x64.zip",
-     "name": "OpenDeck-1.0.0-windows-x64.zip",
-     "size": 18449707,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "ToneShiftEQ",
    "vendor": "brummer10",
    "kind": "effect",
@@ -1992,6 +1992,43 @@
    "formats": [
     "VST3",
     "CLAP"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Prism",
+   "vendor": "Boof2015",
+   "kind": "effect",
+   "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
+   "url": "https://astramusic.dev/prism",
+   "repo": "Boof2015/prism",
+   "stars": 109,
+   "license": "GPL-3.0",
+   "version": "v0.5.0",
+   "download": {
+    "url": "https://github.com/Boof2015/prism/releases/download/v0.5.0/prism-0.5.0-beta-macos-arm64.pkg",
+    "name": "prism-0.5.0-beta-macos-arm64.pkg",
+    "size": 174939870,
+    "type": "pkg"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/Boof2015/prism/releases/download/v0.5.0/prism-0.5.0-beta-macos-arm64.pkg",
+     "name": "prism-0.5.0-beta-macos-arm64.pkg",
+     "size": 174939870,
+     "type": "pkg"
+    },
+    "windows": {
+     "url": "https://github.com/Boof2015/prism/releases/download/v0.5.0/prism-0.5.0-beta-windows-x64-setup.exe",
+     "name": "prism-0.5.0-beta-windows-x64-setup.exe",
+     "size": 134157837,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
+    "AU"
    ],
    "source": "github"
   },
@@ -2027,43 +2064,6 @@
    },
    "formats": [
     "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Prism",
-   "vendor": "Boof2015",
-   "kind": "effect",
-   "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
-   "url": "https://astramusic.dev/prism",
-   "repo": "Boof2015/prism",
-   "stars": 108,
-   "license": "GPL-3.0",
-   "version": "v0.5.0",
-   "download": {
-    "url": "https://github.com/Boof2015/prism/releases/download/v0.5.0/prism-0.5.0-beta-macos-arm64.pkg",
-    "name": "prism-0.5.0-beta-macos-arm64.pkg",
-    "size": 174939870,
-    "type": "pkg"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Boof2015/prism/releases/download/v0.5.0/prism-0.5.0-beta-macos-arm64.pkg",
-     "name": "prism-0.5.0-beta-macos-arm64.pkg",
-     "size": 174939870,
-     "type": "pkg"
-    },
-    "windows": {
-     "url": "https://github.com/Boof2015/prism/releases/download/v0.5.0/prism-0.5.0-beta-windows-x64-setup.exe",
-     "name": "prism-0.5.0-beta-windows-x64-setup.exe",
-     "size": 134157837,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -2280,7 +2280,7 @@
    "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
    "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
    "repo": "innermost47/grm-guitar-vst",
-   "stars": 84,
+   "stars": 85,
    "license": "AGPL-3.0",
    "version": "v0.7.1",
    "download": {
@@ -3017,6 +3017,42 @@
    "source": "github"
   },
   {
+   "name": "Snaptune",
+   "vendor": "NicoFerni",
+   "kind": "effect",
+   "about": "Free, open-source autotune (real-time pitch correction) plugin for vocals: VST3, AU and LV2 for macOS, Windows and Linux. Hard tune to natural, 2.7 ms Live mode",
+   "url": "https://getsnaptune.com",
+   "repo": "NicoFerni/snaptune",
+   "stars": 42,
+   "license": "AGPL-3.0",
+   "version": "v2.4.0",
+   "download": {
+    "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip",
+    "name": "SnapTune-2.4.0-macOS.zip",
+    "size": 17792052,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip",
+     "name": "SnapTune-2.4.0-macOS.zip",
+     "size": 17792052,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Windows.zip",
+     "name": "SnapTune-2.4.0-Windows.zip",
+     "size": 8823780,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "NoAmp Low Rider DI",
    "vendor": "tehguitarist",
    "kind": "effect",
@@ -3049,42 +3085,6 @@
      "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip",
      "name": "NoAmpLowRiderDI-Windows-v1.0.4.zip",
      "size": 20742448,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Snaptune",
-   "vendor": "NicoFerni",
-   "kind": "effect",
-   "about": "Free, open-source autotune (real-time pitch correction) plugin for vocals: VST3, AU and LV2 for macOS, Windows and Linux. Hard tune to natural, 2.7 ms Live mode",
-   "url": "https://getsnaptune.com",
-   "repo": "NicoFerni/snaptune",
-   "stars": 41,
-   "license": "AGPL-3.0",
-   "version": "v2.4.0",
-   "download": {
-    "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip",
-    "name": "SnapTune-2.4.0-macOS.zip",
-    "size": 17792052,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip",
-     "name": "SnapTune-2.4.0-macOS.zip",
-     "size": 17792052,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Windows.zip",
-     "name": "SnapTune-2.4.0-Windows.zip",
-     "size": 8823780,
      "type": "zip"
     }
    },
