@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:06:25Z",
+ "updated": "2026-12-16T15:57:17Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7036,
+   "stars": 7035,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3714,
+   "stars": 3716,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -584,7 +584,7 @@
    "about": "A JUCE plugin for broadband noise reduction",
    "url": "https://github.com/lucianodato/noise-repellent",
    "repo": "lucianodato/noise-repellent",
-   "stars": 586,
+   "stars": 587,
    "license": null,
    "version": "v0.5.0",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
    "url": "https://bananav-editor.github.io/",
    "repo": "acasoq-web/BananaV",
-   "stars": 377,
+   "stars": 380,
    "license": "GPL-3.0",
    "version": "v0.4.0",
    "download": {
@@ -775,7 +775,7 @@
    "about": "Free, open-source sample slicer plugin (VST3, AU, standalone) with stem separation built in: split any sample into drums, bass, vocals and more on your own CPU ",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 361,
+   "stars": 362,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -894,7 +894,7 @@
    "about": "Convolution reverb with pre and post modulation",
    "url": "https://github.com/tiagolr/reevr",
    "repo": "tiagolr/reevr",
-   "stars": 311,
+   "stars": 312,
    "license": "GPL-3.0",
    "version": "v1.4.0",
    "download": {
@@ -1187,9 +1187,9 @@
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-app-v0.9.12-win64.zip",
-     "name": "Ratatouille.lv2-app-v0.9.12-win64.zip",
-     "size": 3084391,
+     "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-vst2-v0.9.12-win64.zip",
+     "name": "Ratatouille.lv2-vst2-v0.9.12-win64.zip",
+     "size": 2955966,
      "type": "zip"
     }
    },
@@ -1708,85 +1708,13 @@
    "source": "github"
   },
   {
-   "name": "Fogpad",
-   "vendor": "igorski",
-   "kind": "effect",
-   "about": "A VST reverb effect in which the reflections can be frozen, filtered, pitch shifted and ultimately disintegrated.",
-   "url": "https://www.igorski.nl/download/fogpad",
-   "repo": "igorski/fogpad",
-   "stars": 133,
-   "license": "MIT",
-   "version": "1.0.3",
-   "download": {
-    "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_macos.zip",
-    "name": "fogpad.1.0.3_macos.zip",
-    "size": 9472202,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_macos.zip",
-     "name": "fogpad.1.0.3_macos.zip",
-     "size": 9472202,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_windows.zip",
-     "name": "fogpad.1.0.3_windows.zip",
-     "size": 2428873,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Regrader",
-   "vendor": "igorski",
-   "kind": "effect",
-   "about": "VST delay plugin where the repeats degrade in resolution",
-   "url": "https://www.igorski.nl/download/regrader",
-   "repo": "igorski/regrader",
-   "stars": 125,
-   "license": "MIT",
-   "version": "1.0.5",
-   "download": {
-    "url": "https://github.com/igorski/regrader/releases/download/1.0.5/regrader.1.0.5_macos.zip",
-    "name": "regrader.1.0.5_macos.zip",
-    "size": 9870628,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/igorski/regrader/releases/download/1.0.5/regrader.1.0.5_macos.zip",
-     "name": "regrader.1.0.5_macos.zip",
-     "size": 9870628,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/igorski/regrader/releases/download/1.0.5/regrader.1.0.5_windows.zip",
-     "name": "regrader.1.0.5_windows.zip",
-     "size": 2858396,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Owmb",
    "vendor": "samplaman",
    "kind": "effect",
    "about": "open wav media browser",
    "url": "https://www.owmbaudio.com",
    "repo": "samplaman/owmb",
-   "stars": 125,
+   "stars": 127,
    "license": null,
    "version": "1.0.0",
    "download": {
@@ -1861,16 +1789,16 @@
    "license": "GPL-2.0",
    "version": "v1.0.0",
    "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-macos-universal.zip",
-    "name": "OpenDeck-1.0.0-plugin-macos-universal.zip",
-    "size": 30487956,
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
+    "name": "OpenDeck-1.0.0-macos-universal.zip",
+    "size": 25377983,
     "type": "zip"
    },
    "downloads": {
     "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-macos-universal.zip",
-     "name": "OpenDeck-1.0.0-plugin-macos-universal.zip",
-     "size": 30487956,
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
+     "name": "OpenDeck-1.0.0-macos-universal.zip",
+     "size": 25377983,
      "type": "zip"
     },
     "windows": {
@@ -1883,89 +1811,6 @@
    "formats": [
     "VST3",
     "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Signalizer",
-   "vendor": "jthorborg",
-   "kind": "effect",
-   "about": "Audio/signal visualizer plugin",
-   "url": "https://jthorborg.com/index.html?ipage=signalizer",
-   "repo": "jthorborg/signalizer",
-   "stars": 119,
-   "license": null,
-   "version": "v0.5.0",
-   "download": {
-    "url": "https://github.com/jthorborg/signalizer/releases/download/v0.5.0/Signalizer_MacOS_0.5.0.zip",
-    "name": "Signalizer_MacOS_0.5.0.zip",
-    "size": 20892696,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/jthorborg/signalizer/releases/download/v0.5.0/Signalizer_Linux_VST_0.5.0.zip",
-     "name": "Signalizer_Linux_VST_0.5.0.zip",
-     "size": 17499169,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/jthorborg/signalizer/releases/download/v0.5.0/Signalizer_MacOS_0.5.0.zip",
-     "name": "Signalizer_MacOS_0.5.0.zip",
-     "size": 20892696,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/jthorborg/signalizer/releases/download/v0.5.0/Signalizer_Windows_VST_0.5.0.zip",
-     "name": "Signalizer_Windows_VST_0.5.0.zip",
-     "size": 10634019,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "OS 251",
-   "vendor": "utokusa",
-   "kind": "instrument",
-   "about": "OS-251 is a synthesizer plugin",
-   "url": "https://onsenaudio.com/products/os251",
-   "repo": "utokusa/OS-251",
-   "stars": 118,
-   "license": "GPL-3.0",
-   "version": "v1.3.0",
-   "download": {
-    "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-macOS.dmg",
-    "name": "OS-251-macOS.dmg",
-    "size": 14645710,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Linux.zip",
-     "name": "OS-251-Linux.zip",
-     "size": 8621948,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-macOS.dmg",
-     "name": "OS-251-macOS.dmg",
-     "size": 14645710,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Windows.zip",
-     "name": "OS-251-Windows.zip",
-     "size": 2397407,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
     "AU"
    ],
    "source": "github"
@@ -2002,7 +1847,7 @@
    "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
    "url": "https://astramusic.dev/prism",
    "repo": "Boof2015/prism",
-   "stars": 110,
+   "stars": 111,
    "license": "GPL-3.0",
    "version": "v0.5.0",
    "download": {
@@ -2512,6 +2357,68 @@
    "source": "github"
   },
   {
+   "name": "MicVST",
+   "vendor": "philipz794",
+   "kind": "effect",
+   "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
+   "url": "https://github.com/philipz794/MicVST",
+   "repo": "philipz794/MicVST",
+   "stars": 47,
+   "license": "GPL-3.0",
+   "version": "v1.3.0",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/philipz794/MicVST/releases/download/v1.3.0/MicVST.exe",
+     "name": "MicVST.exe",
+     "size": 9223168,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "AmpForge",
+   "vendor": "Loursy",
+   "kind": "effect",
+   "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
+   "url": "https://github.com/Loursy/AmpForge",
+   "repo": "Loursy/AmpForge",
+   "stars": 47,
+   "license": "GPL-3.0",
+   "version": "v0.6.0",
+   "download": {
+    "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-macos.zip",
+    "name": "AmpForge-0.6.0-macos.zip",
+    "size": 4103671,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-macos.zip",
+     "name": "AmpForge-0.6.0-macos.zip",
+     "size": 4103671,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-Setup.exe",
+     "name": "AmpForge-0.6.0-Setup.exe",
+     "size": 9624428,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Birdhouse",
    "vendor": "madskjeldgaard",
    "kind": "effect",
@@ -2542,31 +2449,6 @@
    "source": "github"
   },
   {
-   "name": "MicVST",
-   "vendor": "philipz794",
-   "kind": "effect",
-   "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
-   "url": "https://github.com/philipz794/MicVST",
-   "repo": "philipz794/MicVST",
-   "stars": 46,
-   "license": "GPL-3.0",
-   "version": "v1.3.0",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/philipz794/MicVST/releases/download/v1.3.0/MicVST.exe",
-     "name": "MicVST.exe",
-     "size": 9223168,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Ssher Rs",
    "vendor": "poneding",
    "kind": "effect",
@@ -2587,43 +2469,6 @@
    },
    "formats": [
     "CLAP"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "AmpForge",
-   "vendor": "Loursy",
-   "kind": "effect",
-   "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
-   "url": "https://github.com/Loursy/AmpForge",
-   "repo": "Loursy/AmpForge",
-   "stars": 45,
-   "license": "GPL-3.0",
-   "version": "v0.6.0",
-   "download": {
-    "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-macos.zip",
-    "name": "AmpForge-0.6.0-macos.zip",
-    "size": 4103671,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-macos.zip",
-     "name": "AmpForge-0.6.0-macos.zip",
-     "size": 4103671,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-Setup.exe",
-     "name": "AmpForge-0.6.0-Setup.exe",
-     "size": 9624428,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
-    "AU"
    ],
    "source": "github"
   },
