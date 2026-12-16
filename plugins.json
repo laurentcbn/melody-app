@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:27:32Z",
+ "updated": "2026-12-16T01:06:25Z",
  "plugins": [
   {
    "name": "Vital",
@@ -120,30 +120,30 @@
    "repo": "TheWaveWarden/odin2",
    "source": "curated",
    "license": null,
-   "version": "NightlyDevel",
+   "version": "v2.4.2",
    "download": {
-    "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg",
-    "name": "Odin2.4.1MacInstaller.pkg",
-    "size": 132362369,
+    "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg",
+    "name": "Odin2.4.2MacInstaller.pkg",
+    "size": 132678614,
     "type": "pkg"
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip",
-     "name": "Odin2.4.1Linux.zip",
-     "size": 66588004,
+     "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2Linux.zip",
+     "name": "Odin2.4.2Linux.zip",
+     "size": 66599206,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg",
-     "name": "Odin2.4.1MacInstaller.pkg",
-     "size": 132362369,
+     "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg",
+     "name": "Odin2.4.2MacInstaller.pkg",
+     "size": 132678614,
      "type": "pkg"
     },
     "windows": {
-     "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe",
-     "name": "Odin2.4.1WinInstaller.exe",
-     "size": 40936418,
+     "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2WinInstaller.exe",
+     "name": "Odin2.4.2WinInstaller.exe",
+     "size": 41117713,
      "type": "exe"
     }
    }
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7031,
+   "stars": 7036,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3708,
+   "stars": 3714,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1117,
+   "stars": 1119,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -584,7 +584,7 @@
    "about": "A JUCE plugin for broadband noise reduction",
    "url": "https://github.com/lucianodato/noise-repellent",
    "repo": "lucianodato/noise-repellent",
-   "stars": 585,
+   "stars": 586,
    "license": null,
    "version": "v0.5.0",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
    "url": "https://bananav-editor.github.io/",
    "repo": "acasoq-web/BananaV",
-   "stars": 372,
+   "stars": 377,
    "license": "GPL-3.0",
    "version": "v0.4.0",
    "download": {
@@ -772,10 +772,10 @@
    "name": "INTERSECT",
    "vendor": "tucktuckg00se",
    "kind": "instrument",
-   "about": "A nondestructive, time-stretching, and intersecting sample slicer plugin with independent per-slice parameter control.",
+   "about": "Free, open-source sample slicer plugin (VST3, AU, standalone) with stem separation built in: split any sample into drums, bass, vocals and more on your own CPU ",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 360,
+   "stars": 361,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -1091,9 +1091,9 @@
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/brummer10/NeuralRack/releases/download/v0.4.1/NeuralRack-app-v0.4.1-win64.zip",
-     "name": "NeuralRack-app-v0.4.1-win64.zip",
-     "size": 3289307,
+     "url": "https://github.com/brummer10/NeuralRack/releases/download/v0.4.1/NeuralRack-vst3-v0.4.1-win64.zip",
+     "name": "NeuralRack-vst3-v0.4.1-win64.zip",
+     "size": 3140629,
      "type": "zip"
     }
    },
@@ -1110,7 +1110,7 @@
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 214,
+   "stars": 215,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1187,9 +1187,9 @@
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-vst2-v0.9.12-win64.zip",
-     "name": "Ratatouille.lv2-vst2-v0.9.12-win64.zip",
-     "size": 2955966,
+     "url": "https://github.com/brummer10/Ratatouille.lv2/releases/download/v0.9.12/Ratatouille.lv2-app-v0.9.12-win64.zip",
+     "name": "Ratatouille.lv2-app-v0.9.12-win64.zip",
+     "size": 3084391,
      "type": "zip"
     }
    },
@@ -1205,15 +1205,15 @@
    "about": "Terminal based project management",
    "url": "https://kanban.rs",
    "repo": "kanban-rs/kanban",
-   "stars": 199,
+   "stars": 200,
    "license": "Apache-2.0",
-   "version": "v0.13.2",
+   "version": "v0.14.0",
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/kanban-rs/kanban/releases/download/v0.13.2/kanban-v0.13.2-x86_64-pc-windows-msvc.zip",
-     "name": "kanban-v0.13.2-x86_64-pc-windows-msvc.zip",
-     "size": 13302641,
+     "url": "https://github.com/kanban-rs/kanban/releases/download/v0.14.0/kanban-v0.14.0-x86_64-pc-windows-msvc.zip",
+     "name": "kanban-v0.14.0-x86_64-pc-windows-msvc.zip",
+     "size": 13359878,
      "type": "zip"
     }
    },
@@ -1312,7 +1312,7 @@
    "about": "A Dual Delay with more features than it should",
    "url": "https://github.com/tiagolr/qdelay",
    "repo": "tiagolr/qdelay",
-   "stars": 177,
+   "stars": 178,
    "license": "GPL-3.0",
    "version": "v1.2.3",
    "download": {
@@ -1784,7 +1784,7 @@
    "vendor": "samplaman",
    "kind": "effect",
    "about": "open wav media browser",
-   "url": "https://samplaman.github.io/owmb/",
+   "url": "https://www.owmbaudio.com",
    "repo": "samplaman/owmb",
    "stars": 125,
    "license": null,
@@ -1857,7 +1857,7 @@
    "about": "Open-hardware DJ deck",
    "url": "https://audiodestrukt.github.io/freedj-3000/",
    "repo": "audiodestrukt/freedj-3000",
-   "stars": 119,
+   "stars": 122,
    "license": "GPL-2.0",
    "version": "v1.0.0",
    "download": {
@@ -1874,9 +1874,9 @@
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-windows-x64.zip",
-     "name": "OpenDeck-1.0.0-plugin-windows-x64.zip",
-     "size": 17153290,
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-windows-x64.zip",
+     "name": "OpenDeck-1.0.0-windows-x64.zip",
+     "size": 18449707,
      "type": "zip"
     }
    },
@@ -2002,7 +2002,7 @@
    "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
    "url": "https://astramusic.dev/prism",
    "repo": "Boof2015/prism",
-   "stars": 109,
+   "stars": 110,
    "license": "GPL-3.0",
    "version": "v0.5.0",
    "download": {
@@ -2059,90 +2059,6 @@
      "url": "https://github.com/igorski/VSTSID/releases/download/v1.1.2/vstsid.1.1.2_windows.zip",
      "name": "vstsid.1.1.2_windows.zip",
      "size": 2607280,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "ZLSpectrumEqualizer",
-   "vendor": "ZL-Audio",
-   "kind": "effect",
-   "about": "dynamic spectrum equalizer plugin",
-   "url": "https://zl-audio.github.io/plugins/zlspeceq/",
-   "repo": "ZL-Audio/ZLSpectrumEqualizer",
-   "stars": 101,
-   "license": "AGPL-3.0",
-   "version": "0.1.2",
-   "download": {
-    "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-    "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-    "size": 5808458,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-Linux-x86-64-AVX2.zip",
-     "size": 6294913,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-macOS-arm64.dmg",
-     "size": 5808458,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.2/ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
-     "name": "ZL.Spectrum.Equalizer-0.1.2-Windows-x86-64-AVX2.msi",
-     "size": 6299648,
-     "type": "msi"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "XenRoll",
-   "vendor": "Ankalot",
-   "kind": "instrument",
-   "about": "Unique microtonal piano roll audio plugin 😎",
-   "url": "https://github.com/Ankalot/XenRoll",
-   "repo": "Ankalot/XenRoll",
-   "stars": 99,
-   "license": "GPL-3.0",
-   "version": "v0.4.3",
-   "download": {
-    "url": "https://github.com/Ankalot/XenRoll/releases/download/v0.4.3/XenRoll_v0.4.3_VST3_macOS_arm64.zip",
-    "name": "XenRoll_v0.4.3_VST3_macOS_arm64.zip",
-    "size": 2739819,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/Ankalot/XenRoll/releases/download/v0.4.3/XenRoll_v0.4.3_VST3_linux_x86_64.zip",
-     "name": "XenRoll_v0.4.3_VST3_linux_x86_64.zip",
-     "size": 3481536,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/Ankalot/XenRoll/releases/download/v0.4.3/XenRoll_v0.4.3_VST3_macOS_arm64.zip",
-     "name": "XenRoll_v0.4.3_VST3_macOS_arm64.zip",
-     "size": 2739819,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/Ankalot/XenRoll/releases/download/v0.4.3/XenRoll_v0.4.3_VST3_windows.zip",
-     "name": "XenRoll_v0.4.3_VST3_windows.zip",
-     "size": 5213242,
      "type": "zip"
     }
    },
@@ -2269,49 +2185,6 @@
    },
    "formats": [
     "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Grm Guitar Vst",
-   "vendor": "innermost47",
-   "kind": "instrument",
-   "about": "A physically modelled guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar r",
-   "url": "https://www.youtube.com/watch?v=PHgxrdl3X0Q",
-   "repo": "innermost47/grm-guitar-vst",
-   "stars": 85,
-   "license": "AGPL-3.0",
-   "version": "v0.7.1",
-   "download": {
-    "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.7.1/GRM-Guitar-macos-vst3.zip",
-    "name": "GRM-Guitar-macos-vst3.zip",
-    "size": 7595585,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.7.1/GRM-Guitar-linux-vst3.zip",
-     "name": "GRM-Guitar-linux-vst3.zip",
-     "size": 4790310,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.7.1/GRM-Guitar-macos-vst3.zip",
-     "name": "GRM-Guitar-macos-vst3.zip",
-     "size": 7595585,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/innermost47/grm-guitar-vst/releases/download/v0.7.1/GRM-Guitar-windows-vst3.zip",
-     "name": "GRM-Guitar-windows-vst3.zip",
-     "size": 4379282,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -2497,48 +2370,6 @@
    "source": "github"
   },
   {
-   "name": "Vocal Gate",
-   "vendor": "dan-k-k",
-   "kind": "effect",
-   "about": "Free real-time AI Noise Gate VST3/AU plugin. Removes coughs, sneezes, and other artifacts from your live streams, podcasts, and videos.",
-   "url": "https://github.com/dan-k-k/vocal-gate",
-   "repo": "dan-k-k/vocal-gate",
-   "stars": 72,
-   "license": "GPL-3.0",
-   "version": "v1.0.5",
-   "download": {
-    "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Mac_Installer.pkg",
-    "name": "VocalGate_Mac_Installer.pkg",
-    "size": 22596370,
-    "type": "pkg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Linux.zip",
-     "name": "VocalGate_Linux.zip",
-     "size": 10131783,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Mac_Installer.pkg",
-     "name": "VocalGate_Mac_Installer.pkg",
-     "size": 22596370,
-     "type": "pkg"
-    },
-    "windows": {
-     "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Windows_Installer.exe",
-     "name": "VocalGate_Windows_Installer.exe",
-     "size": 31330154,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "SoundObject binary",
    "vendor": "suzumushi0",
    "kind": "effect",
@@ -2559,77 +2390,6 @@
    },
    "formats": [
     "VST3"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Even",
-   "vendor": "egor-sm",
-   "kind": "effect",
-   "about": "12-band parametric EQ",
-   "url": "https://github.com/egor-sm/even",
-   "repo": "egor-sm/even",
-   "stars": 64,
-   "license": "GPL-3.0",
-   "version": "v0.1.0",
-   "download": {
-    "url": "https://github.com/egor-sm/even/releases/download/v0.1.0/Even-0.1.0.pkg",
-    "name": "Even-0.1.0.pkg",
-    "size": 12571296,
-    "type": "pkg"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/egor-sm/even/releases/download/v0.1.0/Even-0.1.0.pkg",
-     "name": "Even-0.1.0.pkg",
-     "size": 12571296,
-     "type": "pkg"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Repitch",
-   "vendor": "ellamenop",
-   "kind": "effect",
-   "about": "a MIDI-controlled audio harmonizer",
-   "url": "https://maxpollack.itch.io/repitch",
-   "repo": "ellamenop/repitch",
-   "stars": 63,
-   "license": null,
-   "version": "v1.0.2",
-   "download": {
-    "url": "https://github.com/ellamenop/repitch/releases/download/v1.0.2/repitch-macOS.zip",
-    "name": "repitch-macOS.zip",
-    "size": 10568723,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/ellamenop/repitch/releases/download/v1.0.2/repitch-Linux.zip",
-     "name": "repitch-Linux.zip",
-     "size": 9272945,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/ellamenop/repitch/releases/download/v1.0.2/repitch-macOS.zip",
-     "name": "repitch-macOS.zip",
-     "size": 10568723,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/ellamenop/repitch/releases/download/v1.0.2/repitch-Windows.zip",
-     "name": "repitch-Windows.zip",
-     "size": 4197656,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "AU"
    ],
    "source": "github"
   },
@@ -2752,47 +2512,6 @@
    "source": "github"
   },
   {
-   "name": "Castello",
-   "vendor": "lucianoiam",
-   "kind": "effect",
-   "about": "A small CLAP/VST reverb plugin based on Csound reverbsc",
-   "url": "https://github.com/lucianoiam/castello",
-   "repo": "lucianoiam/castello",
-   "stars": 47,
-   "license": "GPL-3.0",
-   "version": "v1.3.0",
-   "download": {
-    "url": "https://github.com/lucianoiam/castello/releases/download/v1.3.0/castello-macos-universal-1.3.0.zip",
-    "name": "castello-macos-universal-1.3.0.zip",
-    "size": 912342,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/lucianoiam/castello/releases/download/v1.3.0/castello-linux-x64-1.3.0.zip",
-     "name": "castello-linux-x64-1.3.0.zip",
-     "size": 765043,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/lucianoiam/castello/releases/download/v1.3.0/castello-macos-universal-1.3.0.zip",
-     "name": "castello-macos-universal-1.3.0.zip",
-     "size": 912342,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/lucianoiam/castello/releases/download/v1.3.0/castello-windows-x64-1.3.0.zip",
-     "name": "castello-windows-x64-1.3.0.zip",
-     "size": 1957057,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Birdhouse",
    "vendor": "madskjeldgaard",
    "kind": "effect",
@@ -2823,49 +2542,13 @@
    "source": "github"
   },
   {
-   "name": "Vfd Plugin Suite",
-   "vendor": "vividfeverdreams",
-   "kind": "effect",
-   "about": "Six free, open-source bass-music audio plug-ins (VST3/AU, Mac + Windows) by Vivid Fever Dreams, built with JUCE",
-   "url": "https://www.vividfeverdreams.xyz",
-   "repo": "vividfeverdreams/vfd-plugin-suite",
-   "stars": 46,
-   "license": "AGPL-3.0",
-   "version": "v1.6.6",
-   "download": {
-    "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.6/Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
-    "name": "Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
-    "size": 106475379,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.6/Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
-     "name": "Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Intel-Mac.zip",
-     "size": 106475379,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/vividfeverdreams/vfd-plugin-suite/releases/download/v1.6.6/Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Windows-VST3.zip",
-     "name": "Vivid-Fever-Dreams-Suite-v1.6.6-Beta-Windows-VST3.zip",
-     "size": 37815045,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "MicVST",
    "vendor": "philipz794",
    "kind": "effect",
    "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
    "url": "https://github.com/philipz794/MicVST",
    "repo": "philipz794/MicVST",
-   "stars": 45,
+   "stars": 46,
    "license": "GPL-3.0",
    "version": "v1.3.0",
    "download": null,
@@ -2908,55 +2591,13 @@
    "source": "github"
   },
   {
-   "name": "REV 246",
-   "vendor": "tehguitarist",
-   "kind": "effect",
-   "about": "EMT 246 inspired digital reverb plugin",
-   "url": "https://github.com/tehguitarist/REV-246",
-   "repo": "tehguitarist/REV-246",
-   "stars": 44,
-   "license": "AGPL-3.0",
-   "version": "plugin-v1.0.3",
-   "download": {
-    "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-v1.0.3.zip",
-    "name": "REV246-macOS-v1.0.3.zip",
-    "size": 9911549,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Linux-v1.0.3.zip",
-     "name": "REV246-Linux-v1.0.3.zip",
-     "size": 11535974,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-macOS-v1.0.3.zip",
-     "name": "REV246-macOS-v1.0.3.zip",
-     "size": 9911549,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/tehguitarist/REV-246/releases/download/plugin-v1.0.3/REV246-Windows-v1.0.3.zip",
-     "name": "REV246-Windows-v1.0.3.zip",
-     "size": 6721682,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "AmpForge",
    "vendor": "Loursy",
    "kind": "effect",
    "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
    "url": "https://github.com/Loursy/AmpForge",
    "repo": "Loursy/AmpForge",
-   "stars": 44,
+   "stars": 45,
    "license": "GPL-3.0",
    "version": "v0.6.0",
    "download": {
@@ -2982,114 +2623,6 @@
    "formats": [
     "VST3",
     "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "DeepFilterNet3 VST3",
-   "vendor": "Shuichi346",
-   "kind": "effect",
-   "about": "This is a VST3 plugin that uses the DeepFilterNet3 neural network for high-quality noise suppression.",
-   "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3",
-   "repo": "Shuichi346/DeepFilterNet3-VST3",
-   "stars": 43,
-   "license": "MIT",
-   "version": "v0.7.0",
-   "download": {
-    "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-    "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
-    "size": 88209537,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
-     "name": "DeepFilterNR-v0.7.0-macos-arm64.zip",
-     "size": 88209537,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Snaptune",
-   "vendor": "NicoFerni",
-   "kind": "effect",
-   "about": "Free, open-source autotune (real-time pitch correction) plugin for vocals: VST3, AU and LV2 for macOS, Windows and Linux. Hard tune to natural, 2.7 ms Live mode",
-   "url": "https://getsnaptune.com",
-   "repo": "NicoFerni/snaptune",
-   "stars": 42,
-   "license": "AGPL-3.0",
-   "version": "v2.4.0",
-   "download": {
-    "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip",
-    "name": "SnapTune-2.4.0-macOS.zip",
-    "size": 17792052,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip",
-     "name": "SnapTune-2.4.0-macOS.zip",
-     "size": 17792052,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Windows.zip",
-     "name": "SnapTune-2.4.0-Windows.zip",
-     "size": 8823780,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "NoAmp Low Rider DI",
-   "vendor": "tehguitarist",
-   "kind": "effect",
-   "about": "Audio plugin based on the SansAmp Bass Driver DI using circuit analysis instead of captures.",
-   "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI",
-   "repo": "tehguitarist/NoAmp-Low-Rider-DI",
-   "stars": 42,
-   "license": "AGPL-3.0",
-   "version": "v1.0.4",
-   "download": {
-    "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4.zip",
-    "name": "NoAmpLowRiderDI-macOS-v1.0.4.zip",
-    "size": 38054022,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4.zip",
-     "name": "NoAmpLowRiderDI-Linux-v1.0.4.zip",
-     "size": 39601798,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4.zip",
-     "name": "NoAmpLowRiderDI-macOS-v1.0.4.zip",
-     "size": 38054022,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip",
-     "name": "NoAmpLowRiderDI-Windows-v1.0.4.zip",
-     "size": 20742448,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
     "AU"
    ],
    "source": "github"
