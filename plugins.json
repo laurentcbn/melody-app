@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:57:17Z",
+ "updated": "2026-12-17T11:39:02Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7035,
+   "stars": 7036,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3716,
+   "stars": 3721,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1119,
+   "stars": 1121,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -655,7 +655,7 @@
    "about": "A soundfont editor for quickly designing musical instruments.",
    "url": "https://www.polyphone.io",
    "repo": "davy7125/polyphone",
-   "stars": 493,
+   "stars": 492,
    "license": "GPL-3.0",
    "version": "2.7.4",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
    "url": "https://bananav-editor.github.io/",
    "repo": "acasoq-web/BananaV",
-   "stars": 380,
+   "stars": 383,
    "license": "GPL-3.0",
    "version": "v0.4.0",
    "download": {
@@ -775,7 +775,7 @@
    "about": "Free, open-source sample slicer plugin (VST3, AU, standalone) with stem separation built in: split any sample into drums, bass, vocals and more on your own CPU ",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 362,
+   "stars": 363,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -852,7 +852,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 326,
+   "stars": 327,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -1110,7 +1110,7 @@
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 215,
+   "stars": 216,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1151,7 +1151,7 @@
    "about": "Geonkick is a free software synthesizer capable of generating a wide range of percussive sounds, including kicks, snares, claps, hi-hats, shakers, and also uniq",
    "url": "https://quamplex.com/geonkick",
    "repo": "quamplex/geonkick",
-   "stars": 205,
+   "stars": 207,
    "license": "GPL-3.0",
    "version": "v3.9.2",
    "download": null,
@@ -1181,7 +1181,7 @@
    "about": "Ratatouille is a Neural Model loader and mixer for Linux/Windows",
    "url": "https://github.com/brummer10/Ratatouille.lv2",
    "repo": "brummer10/Ratatouille.lv2",
-   "stars": 201,
+   "stars": 200,
    "license": "BSD-3-Clause",
    "version": "v0.9.12",
    "download": null,
@@ -1454,48 +1454,6 @@
    "source": "github"
   },
   {
-   "name": "ZLSplitter",
-   "vendor": "ZL-Audio",
-   "kind": "effect",
-   "about": "splitter plugin",
-   "url": "https://zl-audio.github.io/plugins/zlsplitter/",
-   "repo": "ZL-Audio/ZLSplitter",
-   "stars": 172,
-   "license": "AGPL-3.0",
-   "version": "0.4.0",
-   "download": {
-    "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg",
-    "name": "ZL.Splitter-0.4.0-macOS-arm64.dmg",
-    "size": 5260634,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64-AVX2.zip",
-     "name": "ZL.Splitter-0.4.0-Linux-x86-64-AVX2.zip",
-     "size": 5848894,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg",
-     "name": "ZL.Splitter-0.4.0-macOS-arm64.dmg",
-     "size": 5260634,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64-AVX2.msi",
-     "name": "ZL.Splitter-0.4.0-Windows-x86-64-AVX2.msi",
-     "size": 5980160,
-     "type": "msi"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "TheKissOfShame",
    "vendor": "hollance",
    "kind": "effect",
@@ -1598,73 +1556,6 @@
    "source": "github"
   },
   {
-   "name": "CloudReverb",
-   "vendor": "xunil-cloud",
-   "kind": "effect",
-   "about": "algorithmic reverb plugin based on CloudSeed",
-   "url": "https://github.com/xunil-cloud/CloudReverb",
-   "repo": "xunil-cloud/CloudReverb",
-   "stars": 150,
-   "license": "GPL-3.0",
-   "version": "v0.5",
-   "download": {
-    "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-macOS.zip",
-    "name": "CloudReverb-v0.5-macOS.zip",
-    "size": 15082485,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-Linux-x86_64.zip",
-     "name": "CloudReverb-v0.5-Linux-x86_64.zip",
-     "size": 7050789,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-macOS.zip",
-     "name": "CloudReverb-v0.5-macOS.zip",
-     "size": 15082485,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-Windows-x86_64.zip",
-     "name": "CloudReverb-v0.5-Windows-x86_64.zip",
-     "size": 8238611,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Drumlabooh",
-   "vendor": "psemiletov",
-   "kind": "instrument",
-   "about": "LV2/VSTi drum machine that can use Hydrogen, SFZ, and own drumkit formats",
-   "url": "https://psemiletov.github.io/drumlabooh/",
-   "repo": "psemiletov/drumlabooh",
-   "stars": 147,
-   "license": "GPL-3.0",
-   "version": "14.2.0",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/psemiletov/drumlabooh/releases/download/14.2.0/drumlabooh-installer.exe",
-     "name": "drumlabooh-installer.exe",
-     "size": 188653325,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Lamb Rs",
    "vendor": "magnetophon",
    "kind": "effect",
@@ -1720,20 +1611,20 @@
    "download": {
     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
     "name": "OWMB-macOS-Universal-Installer.dmg",
-    "size": 52119530,
+    "size": 52823418,
     "type": "dmg"
    },
    "downloads": {
     "windows": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
      "name": "OWMB-Windows-11-x64.zip",
-     "size": 10236984,
+     "size": 10373882,
      "type": "zip"
     },
     "mac": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
      "name": "OWMB-macOS-Universal-Installer.dmg",
-     "size": 52119530,
+     "size": 52823418,
      "type": "dmg"
     }
    },
@@ -1785,7 +1676,7 @@
    "about": "Open-hardware DJ deck",
    "url": "https://audiodestrukt.github.io/freedj-3000/",
    "repo": "audiodestrukt/freedj-3000",
-   "stars": 122,
+   "stars": 121,
    "license": "GPL-2.0",
    "version": "v1.0.0",
    "download": {
@@ -1802,9 +1693,9 @@
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-windows-x64.zip",
-     "name": "OpenDeck-1.0.0-windows-x64.zip",
-     "size": 18449707,
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-windows-x64.zip",
+     "name": "OpenDeck-1.0.0-plugin-windows-x64.zip",
+     "size": 17153290,
      "type": "zip"
     }
    },
@@ -2137,6 +2028,48 @@
    "source": "github"
   },
   {
+   "name": "Mango",
+   "vendor": "odoare",
+   "kind": "instrument",
+   "about": "Modular sound glitcher / mangler",
+   "url": "fx-mechanics.com",
+   "repo": "odoare/Mango",
+   "stars": 74,
+   "license": "AGPL-3.0",
+   "version": "v0.2.2",
+   "download": {
+    "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-macOS-universal.zip",
+    "name": "Mango-macOS-universal.zip",
+    "size": 35403368,
+    "type": "zip"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-Linux-x86_64.zip",
+     "name": "Mango-Linux-x86_64.zip",
+     "size": 16000537,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-macOS-universal.zip",
+     "name": "Mango-macOS-universal.zip",
+     "size": 35403368,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-Windows-x86_64.zip",
+     "name": "Mango-Windows-x86_64.zip",
+     "size": 12407677,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Grisey",
    "vendor": "ZhiyuAlexZhang",
    "kind": "effect",
@@ -2168,48 +2101,6 @@
    },
    "formats": [
     "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Mango",
-   "vendor": "odoare",
-   "kind": "instrument",
-   "about": "Modular sound glitcher / mangler",
-   "url": "fx-mechanics.com",
-   "repo": "odoare/Mango",
-   "stars": 72,
-   "license": "AGPL-3.0",
-   "version": "v0.2.2",
-   "download": {
-    "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-macOS-universal.zip",
-    "name": "Mango-macOS-universal.zip",
-    "size": 35403368,
-    "type": "zip"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-Linux-x86_64.zip",
-     "name": "Mango-Linux-x86_64.zip",
-     "size": 16000537,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-macOS-universal.zip",
-     "name": "Mango-macOS-universal.zip",
-     "size": 35403368,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-Windows-x86_64.zip",
-     "name": "Mango-Windows-x86_64.zip",
-     "size": 12407677,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
     "AU"
    ],
    "source": "github"
