@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:16:00Z",
+ "updated": "2026-12-19T10:43:59Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7037,
+   "stars": 7038,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3727,
+   "stars": 3734,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -692,7 +692,7 @@
    "about": "Audio plugin for custom MP3 distortion and digital glitches",
    "url": "https://github.com/ArdenButterfield/Maim",
    "repo": "ArdenButterfield/Maim",
-   "stars": 394,
+   "stars": 395,
    "license": "GPL-3.0",
    "version": "v1.1.1",
    "download": {
@@ -734,7 +734,7 @@
    "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
    "url": "https://bananav-editor.github.io/",
    "repo": "acasoq-web/BananaV",
-   "stars": 386,
+   "stars": 389,
    "license": "GPL-3.0",
    "version": "v0.4.0",
    "download": {
@@ -775,7 +775,7 @@
    "about": "Free, open-source sample slicer plugin (VST3, AU, standalone) with stem separation built in: split any sample into drums, bass, vocals and more on your own CPU ",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 363,
+   "stars": 365,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -817,7 +817,7 @@
    "about": "Collection of LADSPA/LV2/VST/JACK audio plugins for high-quality processing",
    "url": "http://www.zamaudio.com/?p=976",
    "repo": "zamaudio/zam-plugins",
-   "stars": 330,
+   "stars": 331,
    "license": "GPL-2.0",
    "version": "4.5",
    "download": {
@@ -935,7 +935,7 @@
    "about": "dynamic range processor plugin",
    "url": "https://zl-audio.github.io/plugins/zlcompressor/",
    "repo": "ZL-Audio/ZLCompressor",
-   "stars": 248,
+   "stars": 249,
    "license": "AGPL-3.0",
    "version": "0.6.1",
    "download": {
@@ -992,48 +992,6 @@
      "name": "AmiSampler_macOS.pkg",
      "size": 10980161,
      "type": "pkg"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Just a Sample",
-   "vendor": "BOBONA",
-   "kind": "instrument",
-   "about": "Just a Sample is a modern, open-source audio sampler",
-   "url": "https://bobona.github.io/just-a-sample/",
-   "repo": "BOBONA/Just-a-Sample",
-   "stars": 233,
-   "license": "MIT",
-   "version": "v1.3-latest",
-   "download": {
-    "url": "https://github.com/BOBONA/Just-a-Sample/releases/download/v1.3-latest/JAS.macOS.VST3.v1.3.3.zip",
-    "name": "JAS.macOS.VST3.v1.3.3.zip",
-    "size": 6962376,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/BOBONA/Just-a-Sample/releases/download/v1.3-latest/JAS.macOS.VST3.v1.3.3.zip",
-     "name": "JAS.macOS.VST3.v1.3.3.zip",
-     "size": 6962376,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/BOBONA/Just-a-Sample/releases/download/v1.3-latest/Install.Just.a.Sample.Windows.v1.3.3.zip",
-     "name": "Install.Just.a.Sample.Windows.v1.3.3.zip",
-     "size": 5026813,
-     "type": "zip"
-    },
-    "linux": {
-     "url": "https://github.com/BOBONA/Just-a-Sample/releases/download/v1.3-latest/JAS.Linux.VST3.v1.3.3.zip",
-     "name": "JAS.Linux.VST3.v1.3.3.zip",
-     "size": 3733889,
-     "type": "zip"
     }
    },
    "formats": [
@@ -1151,7 +1109,7 @@
    "about": "Geonkick is a free software synthesizer capable of generating a wide range of percussive sounds, including kicks, snares, claps, hi-hats, shakers, and also uniq",
    "url": "https://quamplex.com/geonkick",
    "repo": "quamplex/geonkick",
-   "stars": 207,
+   "stars": 208,
    "license": "GPL-3.0",
    "version": "v3.9.2",
    "download": null,
@@ -1205,7 +1163,7 @@
    "about": "Terminal based project management",
    "url": "https://kanban.rs",
    "repo": "kanban-rs/kanban",
-   "stars": 200,
+   "stars": 201,
    "license": "Apache-2.0",
    "version": "v0.14.0",
    "download": null,
@@ -1563,30 +1521,67 @@
    "about": "open wav media browser",
    "url": "https://www.owmbaudio.com",
    "repo": "samplaman/owmb",
-   "stars": 127,
+   "stars": 128,
    "license": null,
    "version": "1.0.0",
    "download": {
     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
     "name": "OWMB-macOS-Universal-Installer.dmg",
-    "size": 53646618,
+    "size": 53614030,
     "type": "dmg"
    },
    "downloads": {
     "windows": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
      "name": "OWMB-Windows-11-x64.zip",
-     "size": 10592832,
+     "size": 10596044,
      "type": "zip"
     },
     "mac": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
      "name": "OWMB-macOS-Universal-Installer.dmg",
-     "size": 53646618,
+     "size": 53614030,
      "type": "dmg"
     }
    },
    "formats": [
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Freedj 3000",
+   "vendor": "audiodestrukt",
+   "kind": "effect",
+   "about": "Open-hardware DJ deck",
+   "url": "https://audiodestrukt.github.io/freedj-3000/",
+   "repo": "audiodestrukt/freedj-3000",
+   "stars": 125,
+   "license": "GPL-2.0",
+   "version": "v1.0.3",
+   "download": {
+    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.3/OpenDeck-1.0.3-macos-universal.zip",
+    "name": "OpenDeck-1.0.3-macos-universal.zip",
+    "size": 25490256,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.3/OpenDeck-1.0.3-macos-universal.zip",
+     "name": "OpenDeck-1.0.3-macos-universal.zip",
+     "size": 25490256,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.3/OpenDeck-1.0.3-plugin-windows-x64.zip",
+     "name": "OpenDeck-1.0.3-plugin-windows-x64.zip",
+     "size": 17249768,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -1598,7 +1593,7 @@
    "about": "Asymmetrical Distortion Audio Plugin for Windows, MacOS and Linux",
    "url": "https://dimethoxy.com",
    "repo": "Dimethoxy/Plasma",
-   "stars": 123,
+   "stars": 124,
    "license": "AGPL-3.0",
    "version": "v1.2.1",
    "download": {
@@ -1623,43 +1618,6 @@
    },
    "formats": [
     "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Freedj 3000",
-   "vendor": "audiodestrukt",
-   "kind": "effect",
-   "about": "Open-hardware DJ deck",
-   "url": "https://audiodestrukt.github.io/freedj-3000/",
-   "repo": "audiodestrukt/freedj-3000",
-   "stars": 122,
-   "license": "GPL-2.0",
-   "version": "v1.0.0",
-   "download": {
-    "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
-    "name": "OpenDeck-1.0.0-macos-universal.zip",
-    "size": 25377983,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-macos-universal.zip",
-     "name": "OpenDeck-1.0.0-macos-universal.zip",
-     "size": 25377983,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/audiodestrukt/freedj-3000/releases/download/v1.0.0/OpenDeck-1.0.0-plugin-windows-x64.zip",
-     "name": "OpenDeck-1.0.0-plugin-windows-x64.zip",
-     "size": 17153290,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
     "AU"
    ],
    "source": "github"
@@ -1696,7 +1654,7 @@
    "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
    "url": "https://astramusic.dev/prism",
    "repo": "Boof2015/prism",
-   "stars": 111,
+   "stars": 112,
    "license": "GPL-3.0",
    "version": "v0.5.0",
    "download": {
@@ -1994,30 +1952,30 @@
    "repo": "odoare/Mango",
    "stars": 75,
    "license": "AGPL-3.0",
-   "version": "v0.2.2",
+   "version": "v0.2.3",
    "download": {
-    "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-macOS-universal.zip",
+    "url": "https://github.com/odoare/Mango/releases/download/v0.2.3/Mango-macOS-universal.zip",
     "name": "Mango-macOS-universal.zip",
-    "size": 35403368,
+    "size": 35579490,
     "type": "zip"
    },
    "downloads": {
     "linux": {
-     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-Linux-x86_64.zip",
+     "url": "https://github.com/odoare/Mango/releases/download/v0.2.3/Mango-Linux-x86_64.zip",
      "name": "Mango-Linux-x86_64.zip",
-     "size": 16000537,
+     "size": 16070415,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-macOS-universal.zip",
+     "url": "https://github.com/odoare/Mango/releases/download/v0.2.3/Mango-macOS-universal.zip",
      "name": "Mango-macOS-universal.zip",
-     "size": 35403368,
+     "size": 35579490,
      "type": "zip"
     },
     "windows": {
-     "url": "https://github.com/odoare/Mango/releases/download/v0.2.2/Mango-Windows-x86_64.zip",
+     "url": "https://github.com/odoare/Mango/releases/download/v0.2.3/Mango-Windows-x86_64.zip",
      "name": "Mango-Windows-x86_64.zip",
-     "size": 12407677,
+     "size": 12450983,
      "type": "zip"
     }
    },
@@ -2181,75 +2139,13 @@
    "source": "github"
   },
   {
-   "name": "MicVST",
-   "vendor": "philipz794",
-   "kind": "effect",
-   "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
-   "url": "https://github.com/philipz794/MicVST",
-   "repo": "philipz794/MicVST",
-   "stars": 48,
-   "license": "GPL-3.0",
-   "version": "v1.3.0",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/philipz794/MicVST/releases/download/v1.3.0/MicVST.exe",
-     "name": "MicVST.exe",
-     "size": 9223168,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "AmpForge",
-   "vendor": "Loursy",
-   "kind": "effect",
-   "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
-   "url": "https://github.com/Loursy/AmpForge",
-   "repo": "Loursy/AmpForge",
-   "stars": 48,
-   "license": "GPL-3.0",
-   "version": "v0.6.0",
-   "download": {
-    "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-macos.zip",
-    "name": "AmpForge-0.6.0-macos.zip",
-    "size": 4103671,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-macos.zip",
-     "name": "AmpForge-0.6.0-macos.zip",
-     "size": 4103671,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.6.0/AmpForge-0.6.0-Setup.exe",
-     "name": "AmpForge-0.6.0-Setup.exe",
-     "size": 9624428,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Niner",
    "vendor": "hyperfocusdsp",
    "kind": "instrument",
    "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
    "url": "https://github.com/hyperfocusdsp/niner",
    "repo": "hyperfocusdsp/niner",
-   "stars": 47,
+   "stars": 48,
    "license": "GPL-3.0",
    "version": "v1.0.1",
    "download": null,
@@ -2263,6 +2159,68 @@
    },
    "formats": [
     "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "AmpForge",
+   "vendor": "Loursy",
+   "kind": "effect",
+   "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
+   "url": "https://github.com/Loursy/AmpForge",
+   "repo": "Loursy/AmpForge",
+   "stars": 48,
+   "license": "GPL-3.0",
+   "version": "v0.7.1",
+   "download": {
+    "url": "https://github.com/Loursy/AmpForge/releases/download/v0.7.1/AmpForge-0.7.1-macos.zip",
+    "name": "AmpForge-0.7.1-macos.zip",
+    "size": 4578099,
+    "type": "zip"
+   },
+   "downloads": {
+    "mac": {
+     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.7.1/AmpForge-0.7.1-macos.zip",
+     "name": "AmpForge-0.7.1-macos.zip",
+     "size": 4578099,
+     "type": "zip"
+    },
+    "windows": {
+     "url": "https://github.com/Loursy/AmpForge/releases/download/v0.7.1/AmpForge-0.7.1-Setup.exe",
+     "name": "AmpForge-0.7.1-Setup.exe",
+     "size": 10191550,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "MicVST",
+   "vendor": "philipz794",
+   "kind": "effect",
+   "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
+   "url": "https://github.com/philipz794/MicVST",
+   "repo": "philipz794/MicVST",
+   "stars": 47,
+   "license": "GPL-3.0",
+   "version": "v1.3.0",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/philipz794/MicVST/releases/download/v1.3.0/MicVST.exe",
+     "name": "MicVST.exe",
+     "size": 9223168,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
     "AU"
    ],
    "source": "github"
