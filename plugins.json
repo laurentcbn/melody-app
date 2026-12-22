@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:55:39Z",
+ "updated": "2026-12-22T12:39:16Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7043,
+   "stars": 7047,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3749,
+   "stars": 3752,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1122,
+   "stars": 1123,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -686,6 +686,47 @@
    "source": "github"
   },
   {
+   "name": "BananaV",
+   "vendor": "acasoq-web",
+   "kind": "effect",
+   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
+   "url": "https://bananav-editor.github.io/",
+   "repo": "acasoq-web/BananaV",
+   "stars": 397,
+   "license": "GPL-3.0",
+   "version": "v0.4.0",
+   "download": {
+    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+    "name": "BananaV-0.4.0-macos-universal.dmg",
+    "size": 66958550,
+    "type": "dmg"
+   },
+   "downloads": {
+    "linux": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
+     "name": "BananaV-0.4.0-linux-x64-docs.zip",
+     "size": 135210,
+     "type": "zip"
+    },
+    "mac": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+     "name": "BananaV-0.4.0-macos-universal.dmg",
+     "size": 66958550,
+     "type": "dmg"
+    },
+    "windows": {
+     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
+     "name": "BananaV-0.4.0-windows-x64.zip",
+     "size": 21176121,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Maim",
    "vendor": "ArdenButterfield",
    "kind": "effect",
@@ -728,54 +769,13 @@
    "source": "github"
   },
   {
-   "name": "BananaV",
-   "vendor": "acasoq-web",
-   "kind": "effect",
-   "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
-   "url": "https://bananav-editor.github.io/",
-   "repo": "acasoq-web/BananaV",
-   "stars": 395,
-   "license": "GPL-3.0",
-   "version": "v0.4.0",
-   "download": {
-    "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-    "name": "BananaV-0.4.0-macos-universal.dmg",
-    "size": 66958550,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64-docs.zip",
-     "name": "BananaV-0.4.0-linux-x64-docs.zip",
-     "size": 135210,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
-     "name": "BananaV-0.4.0-macos-universal.dmg",
-     "size": 66958550,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64.zip",
-     "name": "BananaV-0.4.0-windows-x64.zip",
-     "size": 21176121,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3"
-   ],
-   "source": "github"
-  },
-  {
    "name": "INTERSECT",
    "vendor": "tucktuckg00se",
    "kind": "instrument",
    "about": "Free, open-source sample slicer plugin (VST3, AU, standalone) with stem separation built in: split any sample into drums, bass, vocals and more on your own CPU ",
    "url": "https://tucktuckg00se.github.io/INTERSECT/",
    "repo": "tucktuckg00se/INTERSECT",
-   "stars": 366,
+   "stars": 367,
    "license": "GPL-3.0",
    "version": "v0.20.2",
    "download": {
@@ -935,7 +935,7 @@
    "about": "dynamic range processor plugin",
    "url": "https://zl-audio.github.io/plugins/zlcompressor/",
    "repo": "ZL-Audio/ZLCompressor",
-   "stars": 249,
+   "stars": 250,
    "license": "AGPL-3.0",
    "version": "0.6.1",
    "download": {
@@ -1001,6 +1001,31 @@
    "source": "github"
   },
   {
+   "name": "NeuralRack",
+   "vendor": "brummer10",
+   "kind": "effect",
+   "about": "NeuralRack is a Neural Model and Impulse Response File loader for Linux/Windows.",
+   "url": "https://github.com/brummer10/NeuralRack",
+   "repo": "brummer10/NeuralRack",
+   "stars": 225,
+   "license": "BSD-3-Clause",
+   "version": "v0.4.1",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/brummer10/NeuralRack/releases/download/v0.4.1/NeuralRack-vst3-v0.4.1-win64.zip",
+     "name": "NeuralRack-vst3-v0.4.1-win64.zip",
+     "size": 3140629,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP"
+   ],
+   "source": "github"
+  },
+  {
    "name": "Wavetable",
    "vendor": "FigBug",
    "kind": "instrument",
@@ -1037,38 +1062,13 @@
    "source": "github"
   },
   {
-   "name": "NeuralRack",
-   "vendor": "brummer10",
-   "kind": "effect",
-   "about": "NeuralRack is a Neural Model and Impulse Response File loader for Linux/Windows.",
-   "url": "https://github.com/brummer10/NeuralRack",
-   "repo": "brummer10/NeuralRack",
-   "stars": 224,
-   "license": "BSD-3-Clause",
-   "version": "v0.4.1",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/brummer10/NeuralRack/releases/download/v0.4.1/NeuralRack-vst3-v0.4.1-win64.zip",
-     "name": "NeuralRack-vst3-v0.4.1-win64.zip",
-     "size": 3140629,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Ultramaster Kr106",
    "vendor": "kayrockscreenprinting",
    "kind": "instrument",
    "about": "Linux, Osx & Windows JUCE port of Ultramaster Group's classic 2001 software synth",
    "url": "https://kayrock.org/kr106",
    "repo": "kayrockscreenprinting/ultramaster_kr106",
-   "stars": 216,
+   "stars": 217,
    "license": "GPL-3.0",
    "version": "v2.5.13",
    "download": {
@@ -1111,19 +1111,19 @@
    "repo": "quamplex/geonkick",
    "stars": 208,
    "license": "GPL-3.0",
-   "version": "v3.9.2",
+   "version": "v3.9.3",
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.2/GeonkickWindowsInstaller-v3.9.2-x86_64_basic.exe",
-     "name": "GeonkickWindowsInstaller-v3.9.2-x86_64_basic.exe",
-     "size": 15553441,
+     "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.3/GeonkickWindowsInstaller-v3.9.3-x86_64_basic.exe",
+     "name": "GeonkickWindowsInstaller-v3.9.3-x86_64_basic.exe",
+     "size": 15566539,
      "type": "exe"
     },
     "linux": {
-     "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.2/GNULinux_binaries_v3.9.2_basic.zip",
-     "name": "GNULinux_binaries_v3.9.2_basic.zip",
-     "size": 3770896,
+     "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.3/GNULinux_binaries_v3.9.3_basic.zip",
+     "name": "GNULinux_binaries_v3.9.3_basic.zip",
+     "size": 3557229,
      "type": "zip"
     }
    },
@@ -1521,26 +1521,26 @@
    "about": "open wav media browser",
    "url": "https://www.owmbaudio.com",
    "repo": "samplaman/owmb",
-   "stars": 129,
+   "stars": 131,
    "license": null,
    "version": "1.0.0",
    "download": {
-    "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal.dmg",
-    "name": "OWMB-macOS-Universal.dmg",
-    "size": 54031900,
+    "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
+    "name": "OWMB-macOS-Universal-Installer.dmg",
+    "size": 66607351,
     "type": "dmg"
    },
    "downloads": {
     "windows": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
      "name": "OWMB-Windows-11-x64.zip",
-     "size": 10698450,
+     "size": 14200190,
      "type": "zip"
     },
     "mac": {
-     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal.dmg",
-     "name": "OWMB-macOS-Universal.dmg",
-     "size": 54031900,
+     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
+     "name": "OWMB-macOS-Universal-Installer.dmg",
+     "size": 66607351,
      "type": "dmg"
     }
    },
@@ -2139,38 +2139,13 @@
    "source": "github"
   },
   {
-   "name": "Niner",
-   "vendor": "hyperfocusdsp",
-   "kind": "instrument",
-   "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
-   "url": "https://github.com/hyperfocusdsp/niner",
-   "repo": "hyperfocusdsp/niner",
-   "stars": 48,
-   "license": "GPL-3.0",
-   "version": "v1.0.1",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/hyperfocusdsp/niner/releases/download/v1.0.1/niner-windows-x86_64.zip",
-     "name": "niner-windows-x86_64.zip",
-     "size": 22861704,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "CLAP",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "AmpForge",
    "vendor": "Loursy",
    "kind": "effect",
    "about": "Open-source guitar amp simulator plugin for Linux & Windows — VST3/LV2/CLAP, with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)",
    "url": "https://github.com/Loursy/AmpForge",
    "repo": "Loursy/AmpForge",
-   "stars": 48,
+   "stars": 49,
    "license": "GPL-3.0",
    "version": "v0.7.1",
    "download": {
@@ -2195,6 +2170,31 @@
    },
    "formats": [
     "VST3",
+    "CLAP",
+    "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "Niner",
+   "vendor": "hyperfocusdsp",
+   "kind": "instrument",
+   "about": "Monophonic analogue kick drum synthesizer — 3 voices, compression, distortion, EQ.   VST3/CLAP/Standalone for Linux, Windows, macOS",
+   "url": "https://github.com/hyperfocusdsp/niner",
+   "repo": "hyperfocusdsp/niner",
+   "stars": 48,
+   "license": "GPL-3.0",
+   "version": "v1.0.1",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/hyperfocusdsp/niner/releases/download/v1.0.1/niner-windows-x86_64.zip",
+     "name": "niner-windows-x86_64.zip",
+     "size": 22861704,
+     "type": "zip"
+    }
+   },
+   "formats": [
     "CLAP",
     "AU"
    ],
