@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:39:16Z",
+ "updated": "2026-12-23T12:15:13Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7047,
+   "stars": 7049,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3752,
+   "stars": 3755,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -421,9 +421,9 @@
      "type": "dmg"
     },
     "windows": {
-     "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Windows-x86-64-AVX2.msi",
-     "name": "ZL.Equalizer.2-1.4.2-Windows-x86-64-AVX2.msi",
-     "size": 10731520,
+     "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Windows-x86-64.msi",
+     "name": "ZL.Equalizer.2-1.4.2-Windows-x86-64.msi",
+     "size": 10375168,
      "type": "msi"
     }
    },
@@ -692,7 +692,7 @@
    "about": "A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST 3 hosts, studio audio",
    "url": "https://bananav-editor.github.io/",
    "repo": "acasoq-web/BananaV",
-   "stars": 397,
+   "stars": 400,
    "license": "GPL-3.0",
    "version": "v0.4.0",
    "download": {
@@ -852,7 +852,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 328,
+   "stars": 329,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -1001,38 +1001,13 @@
    "source": "github"
   },
   {
-   "name": "NeuralRack",
-   "vendor": "brummer10",
-   "kind": "effect",
-   "about": "NeuralRack is a Neural Model and Impulse Response File loader for Linux/Windows.",
-   "url": "https://github.com/brummer10/NeuralRack",
-   "repo": "brummer10/NeuralRack",
-   "stars": 225,
-   "license": "BSD-3-Clause",
-   "version": "v0.4.1",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/brummer10/NeuralRack/releases/download/v0.4.1/NeuralRack-vst3-v0.4.1-win64.zip",
-     "name": "NeuralRack-vst3-v0.4.1-win64.zip",
-     "size": 3140629,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3",
-    "CLAP"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Wavetable",
    "vendor": "FigBug",
    "kind": "instrument",
    "about": "Wavetable synth",
    "url": "https://socalabs.com/synths/wavetable/",
    "repo": "FigBug/Wavetable",
-   "stars": 225,
+   "stars": 226,
    "license": "BSD-3-Clause",
    "version": "v1.0.37",
    "download": {
@@ -1058,6 +1033,31 @@
    "formats": [
     "VST3",
     "AU"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "NeuralRack",
+   "vendor": "brummer10",
+   "kind": "effect",
+   "about": "NeuralRack is a Neural Model and Impulse Response File loader for Linux/Windows.",
+   "url": "https://github.com/brummer10/NeuralRack",
+   "repo": "brummer10/NeuralRack",
+   "stars": 225,
+   "license": "BSD-3-Clause",
+   "version": "v0.4.1",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/brummer10/NeuralRack/releases/download/v0.4.1/NeuralRack-vst3-v0.4.1-win64.zip",
+     "name": "NeuralRack-vst3-v0.4.1-win64.zip",
+     "size": 3140629,
+     "type": "zip"
+    }
+   },
+   "formats": [
+    "VST3",
+    "CLAP"
    ],
    "source": "github"
   },
@@ -1352,7 +1352,7 @@
    "about": "An unofficial Todoist command line client written in Rust",
    "url": "https://github.com/tod-org/tod",
    "repo": "tod-org/tod",
-   "stars": 173,
+   "stars": 172,
    "license": "MIT",
    "version": "v0.19.0",
    "download": null,
@@ -1527,20 +1527,20 @@
    "download": {
     "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
     "name": "OWMB-macOS-Universal-Installer.dmg",
-    "size": 66607351,
+    "size": 68030928,
     "type": "dmg"
    },
    "downloads": {
     "windows": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-Windows-11-x64.zip",
      "name": "OWMB-Windows-11-x64.zip",
-     "size": 14200190,
+     "size": 14387003,
      "type": "zip"
     },
     "mac": {
      "url": "https://github.com/samplaman/owmb/releases/download/1.0.0/OWMB-macOS-Universal-Installer.dmg",
      "name": "OWMB-macOS-Universal-Installer.dmg",
-     "size": 66607351,
+     "size": 68030928,
      "type": "dmg"
     }
    },
@@ -1556,7 +1556,7 @@
    "about": "Open-hardware DJ deck",
    "url": "https://audiodestrukt.github.io/freedj-3000/",
    "repo": "audiodestrukt/freedj-3000",
-   "stars": 126,
+   "stars": 127,
    "license": "GPL-2.0",
    "version": "v1.0.3",
    "download": {
@@ -1764,7 +1764,7 @@
    "about": "32-partial additive synthesizer laid out like a 32-channel mixer. Every channel is one sine oscillator locked to a harmonic of the played note, and every channe",
    "url": "https://benjamindehli.github.io/overtonium/",
    "repo": "benjamindehli/overtonium",
-   "stars": 90,
+   "stars": 91,
    "license": "AGPL-3.0",
    "version": "v1.20.0",
    "download": {
