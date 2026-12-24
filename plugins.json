@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:15:13Z",
+ "updated": "2026-12-24T12:23:20Z",
  "plugins": [
   {
    "name": "Vital",
@@ -321,7 +321,7 @@
    "about": "Noise suppression plugin based on Xiph's RNNoise",
    "url": "https://github.com/werman/noise-suppression-for-voice",
    "repo": "werman/noise-suppression-for-voice",
-   "stars": 7049,
+   "stars": 7053,
    "license": "GPL-3.0",
    "version": "v1.22",
    "download": {
@@ -363,7 +363,7 @@
    "about": "Audio Plugin for Audio to MIDI transcription using deep learning.",
    "url": "https://neuralnote.co/",
    "repo": "DamRsn/NeuralNote",
-   "stars": 3755,
+   "stars": 3759,
    "license": "Apache-2.0",
    "version": "v2.2.1",
    "download": {
@@ -398,7 +398,7 @@
    "about": "dynamic equalizer plugin",
    "url": "https://zl-audio.github.io/plugins/zlequalizer2/",
    "repo": "ZL-Audio/ZLEqualizer",
-   "stars": 1123,
+   "stars": 1124,
    "license": "AGPL-3.0",
    "version": "1.4.2",
    "download": {
@@ -518,7 +518,7 @@
    "about": "A physically modeled synth",
    "url": "https://github.com/tiagolr/ripplerx",
    "repo": "tiagolr/ripplerx",
-   "stars": 683,
+   "stars": 684,
    "license": "GPL-3.0",
    "version": "v1.5.20",
    "download": {
@@ -655,7 +655,7 @@
    "about": "A soundfont editor for quickly designing musical instruments.",
    "url": "https://www.polyphone.io",
    "repo": "davy7125/polyphone",
-   "stars": 493,
+   "stars": 494,
    "license": "GPL-3.0",
    "version": "2.7.4",
    "download": {
@@ -852,7 +852,7 @@
    "about": "A Free Roland TB-303 Plugin for Windows, MacOS and Linux: VST2, VST3, LV2, CLAP and AU.",
    "url": "https://midilab.co/jc303",
    "repo": "midilab/jc303",
-   "stars": 329,
+   "stars": 330,
    "license": "GPL-3.0",
    "version": "v0.14.1",
    "download": {
@@ -925,78 +925,6 @@
    },
    "formats": [
     "VST3"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "ZLCompressor",
-   "vendor": "ZL-Audio",
-   "kind": "effect",
-   "about": "dynamic range processor plugin",
-   "url": "https://zl-audio.github.io/plugins/zlcompressor/",
-   "repo": "ZL-Audio/ZLCompressor",
-   "stars": 250,
-   "license": "AGPL-3.0",
-   "version": "0.6.1",
-   "download": {
-    "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg",
-    "name": "ZL.Compressor-0.6.1-macOS-arm64.dmg",
-    "size": 12527352,
-    "type": "dmg"
-   },
-   "downloads": {
-    "linux": {
-     "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64.zip",
-     "name": "ZL.Compressor-0.6.1-Linux-x86-64.zip",
-     "size": 8943456,
-     "type": "zip"
-    },
-    "mac": {
-     "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg",
-     "name": "ZL.Compressor-0.6.1-macOS-arm64.dmg",
-     "size": 12527352,
-     "type": "dmg"
-    },
-    "windows": {
-     "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64.msi",
-     "name": "ZL.Compressor-0.6.1-Windows-x86-64.msi",
-     "size": 10944512,
-     "type": "msi"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Ami Sampler VST",
-   "vendor": "astriiddev",
-   "kind": "instrument",
-   "about": "VSTi  8-bit Sampler inspired by the sound of the famous Commodore Amiga for Windows/MacOS/Linux using VST3/AU/LV2",
-   "url": "https://github.com/astriiddev/Ami-Sampler-VST",
-   "repo": "astriiddev/Ami-Sampler-VST",
-   "stars": 239,
-   "license": "GPL-3.0",
-   "version": "v0.7.2",
-   "download": {
-    "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg",
-    "name": "AmiSampler_macOS.pkg",
-    "size": 10980161,
-    "type": "pkg"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/astriiddev/Ami-Sampler-VST/releases/download/v0.7.2/AmiSampler_macOS.pkg",
-     "name": "AmiSampler_macOS.pkg",
-     "size": 10980161,
-     "type": "pkg"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
    ],
    "source": "github"
   },
@@ -1103,32 +1031,26 @@
    "source": "github"
   },
   {
-   "name": "Geonkick",
-   "vendor": "quamplex",
-   "kind": "instrument",
-   "about": "Geonkick is a free software synthesizer capable of generating a wide range of percussive sounds, including kicks, snares, claps, hi-hats, shakers, and also uniq",
-   "url": "https://quamplex.com/geonkick",
-   "repo": "quamplex/geonkick",
-   "stars": 208,
-   "license": "GPL-3.0",
-   "version": "v3.9.3",
+   "name": "Kanban",
+   "vendor": "kanban-rs",
+   "kind": "effect",
+   "about": "Terminal based project management",
+   "url": "https://kanban.rs",
+   "repo": "kanban-rs/kanban",
+   "stars": 203,
+   "license": "Apache-2.0",
+   "version": "v0.14.0",
    "download": null,
    "downloads": {
     "windows": {
-     "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.3/GeonkickWindowsInstaller-v3.9.3-x86_64_basic.exe",
-     "name": "GeonkickWindowsInstaller-v3.9.3-x86_64_basic.exe",
-     "size": 15566539,
-     "type": "exe"
-    },
-    "linux": {
-     "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.3/GNULinux_binaries_v3.9.3_basic.zip",
-     "name": "GNULinux_binaries_v3.9.3_basic.zip",
-     "size": 3557229,
+     "url": "https://github.com/kanban-rs/kanban/releases/download/v0.14.0/kanban-v0.14.0-x86_64-pc-windows-msvc.zip",
+     "name": "kanban-v0.14.0-x86_64-pc-windows-msvc.zip",
+     "size": 13359878,
      "type": "zip"
     }
    },
    "formats": [
-    "VST3"
+    "CLAP"
    ],
    "source": "github"
   },
@@ -1153,71 +1075,6 @@
    },
    "formats": [
     "CLAP"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Kanban",
-   "vendor": "kanban-rs",
-   "kind": "effect",
-   "about": "Terminal based project management",
-   "url": "https://kanban.rs",
-   "repo": "kanban-rs/kanban",
-   "stars": 202,
-   "license": "Apache-2.0",
-   "version": "v0.14.0",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/kanban-rs/kanban/releases/download/v0.14.0/kanban-v0.14.0-x86_64-pc-windows-msvc.zip",
-     "name": "kanban-v0.14.0-x86_64-pc-windows-msvc.zip",
-     "size": 13359878,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "CLAP"
-   ],
-   "source": "github"
-  },
-  {
-   "name": "Schrammel OJD",
-   "vendor": "JanosGit",
-   "kind": "effect",
-   "about": "Audio plugin model of a modern classic guitar overdrive Pedal",
-   "url": "https://schrammel.io",
-   "repo": "JanosGit/Schrammel_OJD",
-   "stars": 197,
-   "license": "GPL-3.0",
-   "version": "0.9.9",
-   "download": {
-    "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-mac.zip",
-    "name": "OJD-installer-mac.zip",
-    "size": 44736644,
-    "type": "zip"
-   },
-   "downloads": {
-    "mac": {
-     "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-mac.zip",
-     "name": "OJD-installer-mac.zip",
-     "size": 44736644,
-     "type": "zip"
-    },
-    "windows": {
-     "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-installer-windows.zip",
-     "name": "OJD-installer-windows.zip",
-     "size": 23570477,
-     "type": "zip"
-    },
-    "linux": {
-     "url": "https://github.com/JanosGit/Schrammel_OJD/releases/download/0.9.9/OJD-linux.zip",
-     "name": "OJD-linux.zip",
-     "size": 11001922,
-     "type": "zip"
-    }
-   },
-   "formats": [
-    "VST3"
    ],
    "source": "github"
   },
@@ -1629,7 +1486,7 @@
    "about": "Real-time audio analysis and metering for desktop, DAWs, and the terminal",
    "url": "https://astramusic.dev/prism",
    "repo": "Boof2015/prism",
-   "stars": 114,
+   "stars": 116,
    "license": "GPL-3.0",
    "version": "v0.5.0",
    "download": {
@@ -1666,7 +1523,7 @@
    "about": "12-band equalizer designed for precise spectral shaping, mixing, mastering, and corrective audio processing.",
    "url": "https://github.com/brummer10/ToneShiftEQ",
    "repo": "brummer10/ToneShiftEQ",
-   "stars": 113,
+   "stars": 114,
    "license": "BSD-3-Clause",
    "version": "v1.3.0",
    "download": null,
@@ -1992,7 +1849,7 @@
    "about": "Free, open-source metering plugin for mixing and mastering: LUFS loudness (EBU R 128), true peak, spectrum, spectrogram and goniometer in one window. VST3 / AU ",
    "url": "https://github.com/ZhiyuAlexZhang/Grisey",
    "repo": "ZhiyuAlexZhang/Grisey",
-   "stars": 73,
+   "stars": 74,
    "license": "GPL-3.0",
    "version": "v2.0.0-beta.1",
    "download": {
@@ -2201,31 +2058,6 @@
    "source": "github"
   },
   {
-   "name": "MicVST",
-   "vendor": "philipz794",
-   "kind": "effect",
-   "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
-   "url": "https://github.com/philipz794/MicVST",
-   "repo": "philipz794/MicVST",
-   "stars": 47,
-   "license": "GPL-3.0",
-   "version": "v1.3.0",
-   "download": null,
-   "downloads": {
-    "windows": {
-     "url": "https://github.com/philipz794/MicVST/releases/download/v1.3.0/MicVST.exe",
-     "name": "MicVST.exe",
-     "size": 9223168,
-     "type": "exe"
-    }
-   },
-   "formats": [
-    "VST3",
-    "AU"
-   ],
-   "source": "github"
-  },
-  {
    "name": "Birdhouse",
    "vendor": "madskjeldgaard",
    "kind": "effect",
@@ -2252,6 +2084,31 @@
    "formats": [
     "VST3",
     "CLAP"
+   ],
+   "source": "github"
+  },
+  {
+   "name": "MicVST",
+   "vendor": "philipz794",
+   "kind": "effect",
+   "about": "Lightweight Windows Mic tray app: route a microphone through a VST3 plugin chain into a virtual audio cable, usable as a mic in any app.",
+   "url": "https://github.com/philipz794/MicVST",
+   "repo": "philipz794/MicVST",
+   "stars": 46,
+   "license": "GPL-3.0",
+   "version": "v1.3.0",
+   "download": null,
+   "downloads": {
+    "windows": {
+     "url": "https://github.com/philipz794/MicVST/releases/download/v1.3.0/MicVST.exe",
+     "name": "MicVST.exe",
+     "size": 9223168,
+     "type": "exe"
+    }
+   },
+   "formats": [
+    "VST3",
+    "AU"
    ],
    "source": "github"
   },
